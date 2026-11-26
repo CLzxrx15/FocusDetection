@@ -6,12 +6,12 @@ This README provides an overview of the package and explains how to prepare the 
 
 ## Package Contents
 
-| Location | Contents |
-| --- | --- |
-| `Data_sets/` | Dataset files used with the detection and experiment tools. |
-| [Data_sets/README_EN.md](Data_sets/README_EN.md) | Dataset-specific documentation and usage information. |
-| `FocusDetection/` | Detection tool implementation and supporting scripts. |
-| [FocusDetection/README_EN.md](FocusDetection/README_EN.md) | Environment requirements, tool usage, input and output formats, and execution examples. |
+| Location                                                | Contents                                                                                |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `Data_sets/`                                            | Dataset files used with the detection and experiment tools.                             |
+| [Data_sets/README_EN.md](Data_sets/README.md)           | Dataset-specific documentation and usage information.                                   |
+| `FocusDetection/`                                       | Detection tool implementation and supporting scripts.                                   |
+| [FocusDetection/README_EN.md](FocusDetection/README.md) | Environment requirements, tool usage, input and output formats, and execution examples. |
 
 ## Reproducing the Results
 
