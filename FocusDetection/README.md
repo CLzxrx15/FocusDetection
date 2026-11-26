@@ -1,4 +1,4 @@
-# ccc
+# FocusDetection
 
 > Documentation note: Absolute paths in examples are generic placeholders. Replace them with paths on your machine. Commands, option names, JSON field names, and rule IDs retain their original spelling. Human-readable messages and UI text in illustrative JSON examples are translated; actual tool output may retain Chinese text.
 
@@ -50,21 +50,21 @@ On Windows, use the `tools/*.cmd` entry points where possible. To invoke scripts
 
 ## Tool overview
 
-| Tool | Purpose | Typical input | Typical output |
-| --- | --- | --- | --- |
-| `add-arkui-keys` | Add `.key()` to built-in ArkUI components and locate source code by `key`. | An `.ets` root directory, or one or more `key` values. | Updated source files or query results in `key-query-json/`. |
-| `capture-hdc-ui` | Capture the raw UI tree, screenshot, accessibility focus order, and inspector accessibility information from a HarmonyOS device. | A connected device; optional `device/prefix` settings. | `uitree/`, `images/`, `focusByHdc/`, `accessibilityInfo/`. |
-| `process-uitree` | Clean the raw UI tree and populate inspector accessibility attributes and HDC focus results by `accessibilityId`. | Raw UI tree JSON and matching JSON files in `accessibilityInfo/` and `focusByHdc/`. | `uitree-processed/*.processed.json` |
-| `apply-focus` | Preserve existing Boolean `focus` values or recompute focus results using rules. | Output from `process-uitree`. | `uitree-focused/*.processed.focus.json` |
-| `detect-focus-penetration` | Independently detect focus leakage through dialogs or overlays. | Processed/focused tree JSON and a matching `focusByHdc/` JSON file. | `focus-penetration/*.focus-penetration.json` |
-| `rule-detection` | Produce two result categories, `issues` and `suspicions`, and detect focus leakage. | Processed/focused tree JSON and a matching `focusByHdc/` JSON file. | `rule-detection/*.rules.json` |
-| `draw-focus-boxes` | Draw green boxes around nodes with `focus=true`. | Focused tree JSON and the original screenshot. | `focus-box-images/*.focus-box.*` |
-| `draw-issues-boxes` | Overlay red `issues` boxes on an image with green focus boxes. | `rule-detection` results and the image with green boxes. | `issues-box-images/*.issues-box.*` |
-| `pack-suspicion-data` | Package contextual evidence for `suspicions`. | `rules.json`, a processed/focused tree, the original screenshot, and the `.ets` root directory. | `suspicion-data/<name>/` |
-| `mllm-review-runner` | Review each item in `suspicions` with a multimodal model. | `suspicion-data/<name>/` | `mllm-results.json/jsonl/csv` |
-| `final-detection-report` | Generate images with blue boxes, final reports, and an HTML review page from rule and MLLM results. | `rules.json`, `mllm-results.json`, and the image with red boxes. | `suspicion-box-images/`, `final-detection-report/<name>/` |
-| `run-uitree-pipeline` | Run the complete pipeline with one command. | An `.ets` root directory, or manually supplied UI tree, screenshot, and matching auxiliary JSON files. | Final annotated images, `suspicion-data`, MLLM review results, and final detection reports. |
-| `history-data` | Archive or clear the outputs of each stage. | Output folders under the `ccc/` root. | `tmp/historyData/<corresponding-directory>/` |
+| Tool                       | Purpose                                                                                                                          | Typical input                                                                                          | Typical output                                                                              |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| `add-arkui-keys`           | Add `.key()` to built-in ArkUI components and locate source code by `key`.                                                       | An `.ets` root directory, or one or more `key` values.                                                 | Updated source files or query results in `key-query-json/`.                                 |
+| `capture-hdc-ui`           | Capture the raw UI tree, screenshot, accessibility focus order, and inspector accessibility information from a HarmonyOS device. | A connected device; optional `device/prefix` settings.                                                 | `uitree/`, `images/`, `focusByHdc/`, `accessibilityInfo/`.                                  |
+| `process-uitree`           | Clean the raw UI tree and populate inspector accessibility attributes and HDC focus results by `accessibilityId`.                | Raw UI tree JSON and matching JSON files in `accessibilityInfo/` and `focusByHdc/`.                    | `uitree-processed/*.processed.json`                                                         |
+| `apply-focus`              | Preserve existing Boolean `focus` values or recompute focus results using rules.                                                 | Output from `process-uitree`.                                                                          | `uitree-focused/*.processed.focus.json`                                                     |
+| `detect-focus-penetration` | Independently detect focus leakage through dialogs or overlays.                                                                  | Processed/focused tree JSON and a matching `focusByHdc/` JSON file.                                    | `focus-penetration/*.focus-penetration.json`                                                |
+| `rule-detection`           | Produce two result categories, `issues` and `suspicions`, and detect focus leakage.                                              | Processed/focused tree JSON and a matching `focusByHdc/` JSON file.                                    | `rule-detection/*.rules.json`                                                               |
+| `draw-focus-boxes`         | Draw green boxes around nodes with `focus=true`.                                                                                 | Focused tree JSON and the original screenshot.                                                         | `focus-box-images/*.focus-box.*`                                                            |
+| `draw-issues-boxes`        | Overlay red `issues` boxes on an image with green focus boxes.                                                                   | `rule-detection` results and the image with green boxes.                                               | `issues-box-images/*.issues-box.*`                                                          |
+| `pack-suspicion-data`      | Package contextual evidence for `suspicions`.                                                                                    | `rules.json`, a processed/focused tree, the original screenshot, and the `.ets` root directory.        | `suspicion-data/<name>/`                                                                    |
+| `mllm-review-runner`       | Review each item in `suspicions` with a multimodal model.                                                                        | `suspicion-data/<name>/`                                                                               | `mllm-results.json/jsonl/csv`                                                               |
+| `final-detection-report`   | Generate images with blue boxes, final reports, and an HTML review page from rule and MLLM results.                              | `rules.json`, `mllm-results.json`, and the image with red boxes.                                       | `suspicion-box-images/`, `final-detection-report/<name>/`                                   |
+| `run-uitree-pipeline`      | Run the complete pipeline with one command.                                                                                      | An `.ets` root directory, or manually supplied UI tree, screenshot, and matching auxiliary JSON files. | Final annotated images, `suspicion-data`, MLLM review results, and final detection reports. |
+| `history-data`             | Archive or clear the outputs of each stage.                                                                                      | Output folders under the `ccc/` root.                                                                  | `tmp/historyData/<corresponding-directory>/`                                                |
 
 ## Requirements
 
@@ -77,24 +77,24 @@ On Windows, use the `tools/*.cmd` entry points where possible. To invoke scripts
 
 ## Common directories
 
-| Directory | Purpose |
-| --- | --- |
-| `tools/` | All tool scripts and `.cmd/.ps1` entry points. |
-| `uitree/` | Raw UI tree JSON files. |
-| `images/` | Original screenshots. |
-| `focusByHdc/` | Focus-order JSON files collected using `hdc shell hilog -T AceAccessibility` and `uiInput fling 250 1200 950 1200 5000`. |
-| `accessibilityInfo/` | Inspector accessibility trees captured using `hidumper -s WindowManagerService -a '-w <hostWindowId> -inspector'` and converted to JSON. |
-| `uitree-processed/` | Output from `process-uitree`. |
-| `uitree-focused/` | Output from `apply-focus`. |
-| `focus-penetration/` | Output from `detect-focus-penetration`. |
-| `rule-detection/` | Output from `rule-detection`. |
-| `focus-box-images/` | Images with green focus boxes. |
-| `issues-box-images/` | Images with red issue boxes. |
-| `suspicion-data/` | Output directory for `pack-suspicion-data`. |
-| `suspicion-box-images/` | Images with blue suspicion boxes. |
-| `final-detection-report/` | Final detection report directories. |
-| `key-query-json/` | JSON results from `add-arkui-keys --find-key`. |
-| `tmp/` | Temporary files; `tmp/historyData/` stores archived outputs from the pipeline stages. |
+| Directory                 | Purpose                                                                                                                                  |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| `tools/`                  | All tool scripts and `.cmd/.ps1` entry points.                                                                                           |
+| `uitree/`                 | Raw UI tree JSON files.                                                                                                                  |
+| `images/`                 | Original screenshots.                                                                                                                    |
+| `focusByHdc/`             | Focus-order JSON files collected using `hdc shell hilog -T AceAccessibility` and `uiInput fling 250 1200 950 1200 5000`.                 |
+| `accessibilityInfo/`      | Inspector accessibility trees captured using `hidumper -s WindowManagerService -a '-w <hostWindowId> -inspector'` and converted to JSON. |
+| `uitree-processed/`       | Output from `process-uitree`.                                                                                                            |
+| `uitree-focused/`         | Output from `apply-focus`.                                                                                                               |
+| `focus-penetration/`      | Output from `detect-focus-penetration`.                                                                                                  |
+| `rule-detection/`         | Output from `rule-detection`.                                                                                                            |
+| `focus-box-images/`       | Images with green focus boxes.                                                                                                           |
+| `issues-box-images/`      | Images with red issue boxes.                                                                                                             |
+| `suspicion-data/`         | Output directory for `pack-suspicion-data`.                                                                                              |
+| `suspicion-box-images/`   | Images with blue suspicion boxes.                                                                                                        |
+| `final-detection-report/` | Final detection report directories.                                                                                                      |
+| `key-query-json/`         | JSON results from `add-arkui-keys --find-key`.                                                                                           |
+| `tmp/`                    | Temporary files; `tmp/historyData/` stores archived outputs from the pipeline stages.                                                    |
 
 ## Entry points
 
@@ -173,12 +173,12 @@ tools\add-arkui-keys.cmd --root <ets-root> --find-key <key-a> --find-key <key-b>
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--root` | Yes | Absolute or relative path to the `.ets` root directory. | Recursively scan all `.ets` files under this directory. |
-| `--write` | No | Flag; no value required. | Write `.key(...)` into the source files. If omitted, only preview the changes. |
-| `--find-key` | No | A specific key string, such as `auto_key_9dfab74f88_00000012`. | Locate the corresponding component. May be specified multiple times. |
-| `--help` | No | No value | Print help. |
+| Parameter    | Required | Value                                                          | Description                                                                    |
+| ------------ | -------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| `--root`     | Yes      | Absolute or relative path to the `.ets` root directory.        | Recursively scan all `.ets` files under this directory.                        |
+| `--write`    | No       | Flag; no value required.                                       | Write `.key(...)` into the source files. If omitted, only preview the changes. |
+| `--find-key` | No       | A specific key string, such as `auto_key_9dfab74f88_00000012`. | Locate the corresponding component. May be specified multiple times.           |
+| `--help`     | No       | No value                                                       | Print help.                                                                    |
 
 Constraints:
 
@@ -391,15 +391,15 @@ node tools\capture-hdc-ui.js [--device <target-id>] [--prefix <name>] [--focus-m
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--device` | No | A device ID listed by `hdc list targets`. | If omitted, automatically select the only connected device; report an error if multiple devices are connected. |
-| `--prefix` | No | Output filename prefix, without an extension. | If omitted, automatically generate `ui_<date>_<timestamp>_<index>`. |
-| `--focus-max-flings` | No | Positive integer. | Maximum number of swipes for HDC focus-order collection; default: `150`. |
-| `--focus-event-timeout-ms` | No | Positive integer, in milliseconds. | Maximum wait for focus events after each swipe; default: `3000`. Once the event conditions are met, wait for approximately `500ms` of hilog inactivity before selecting the last `event:32768`. |
-| `--skip-focus-hdc` | No | No value. | Skip HDC focus-order collection. |
-| `--skip-accessibility-info` | No | No value. | Skip WindowManagerService inspector accessibility information collection. |
-| `--help` | No | No value | Print help. |
+| Parameter                   | Required | Value                                         | Description                                                                                                                                                                                     |
+| --------------------------- | -------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--device`                  | No       | A device ID listed by `hdc list targets`.     | If omitted, automatically select the only connected device; report an error if multiple devices are connected.                                                                                  |
+| `--prefix`                  | No       | Output filename prefix, without an extension. | If omitted, automatically generate `ui_<date>_<timestamp>_<index>`.                                                                                                                             |
+| `--focus-max-flings`        | No       | Positive integer.                             | Maximum number of swipes for HDC focus-order collection; default: `150`.                                                                                                                        |
+| `--focus-event-timeout-ms`  | No       | Positive integer, in milliseconds.            | Maximum wait for focus events after each swipe; default: `3000`. Once the event conditions are met, wait for approximately `500ms` of hilog inactivity before selecting the last `event:32768`. |
+| `--skip-focus-hdc`          | No       | No value.                                     | Skip HDC focus-order collection.                                                                                                                                                                |
+| `--skip-accessibility-info` | No       | No value.                                     | Skip WindowManagerService inspector accessibility information collection.                                                                                                                       |
+| `--help`                    | No       | No value                                      | Print help.                                                                                                                                                                                     |
 
 ### Default output paths
 
@@ -563,14 +563,14 @@ node tools\process-uitree.js --tree <ui-tree-json> [--accessibility-info <json>]
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--tree` | Yes | Path to the raw UI tree JSON file. | Input must be a single JSON file. |
-| `--accessibility-info` | No | Path to the inspector accessibility information JSON file. | Defaults to `ccc/accessibilityInfo/<tree-filename>.json`. |
-| `--focus-hdc` | No | Path to the HDC focus-order JSON file. | Defaults to `ccc/focusByHdc/<tree-filename>.json`. |
-| `--out` | No | Output JSON file path. | If omitted, use the default output path. |
-| `--root` | No | Any value. | Retained only for compatibility with older commands; `.ets` source files are no longer read. |
-| `--help` | No | No value | Print help. |
+| Parameter              | Required | Value                                                      | Description                                                                                  |
+| ---------------------- | -------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `--tree`               | Yes      | Path to the raw UI tree JSON file.                         | Input must be a single JSON file.                                                            |
+| `--accessibility-info` | No       | Path to the inspector accessibility information JSON file. | Defaults to `ccc/accessibilityInfo/<tree-filename>.json`.                                    |
+| `--focus-hdc`          | No       | Path to the HDC focus-order JSON file.                     | Defaults to `ccc/focusByHdc/<tree-filename>.json`.                                           |
+| `--out`                | No       | Output JSON file path.                                     | If omitted, use the default output path.                                                     |
+| `--root`               | No       | Any value.                                                 | Retained only for compatibility with older commands; `.ets` source files are no longer read. |
+| `--help`               | No       | No value                                                   | Print help.                                                                                  |
 
 ### Default output paths
 
@@ -745,12 +745,12 @@ node tools\apply-focus.js --tree <processed-ui-tree-json> [--out <output-json>] 
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--tree` | Yes | Path to the JSON file generated by `process-uitree`. | Input must be a single JSON file. |
-| `--out` | No | Output JSON file path. | If omitted, use the default output path. |
-| `--recompute` | No | No value. | Force recalculation using this tool's rules, even when nodes already have Boolean `focus` values. |
-| `--help` | No | No value | Print help. |
+| Parameter     | Required | Value                                                | Description                                                                                       |
+| ------------- | -------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `--tree`      | Yes      | Path to the JSON file generated by `process-uitree`. | Input must be a single JSON file.                                                                 |
+| `--out`       | No       | Output JSON file path.                               | If omitted, use the default output path.                                                          |
+| `--recompute` | No       | No value.                                            | Force recalculation using this tool's rules, even when nodes already have Boolean `focus` values. |
+| `--help`      | No       | No value                                             | Print help.                                                                                       |
 
 ### Default output paths
 
@@ -885,12 +885,12 @@ node tools\detect-focus-penetration.js --tree <processed-ui-tree-json> [--focus-
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--tree` | Yes | Processed/focused UI tree JSON containing `attributes.focus`. | Usually output from `process-uitree`; output from `apply-focus` is also supported. |
-| `--focus-hdc` | No | Path to the HDC focus-order JSON file. | Defaults to `ccc/focusByHdc/<tree-filename>.json`; the matching original tree name can be inferred from `.processed` or `.processed.focus` filenames. |
-| `--out` | No | Output JSON file path. | If omitted, use the default output path. |
-| `--help` | No | No value | Print help. |
+| Parameter     | Required | Value                                                         | Description                                                                                                                                           |
+| ------------- | -------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--tree`      | Yes      | Processed/focused UI tree JSON containing `attributes.focus`. | Usually output from `process-uitree`; output from `apply-focus` is also supported.                                                                    |
+| `--focus-hdc` | No       | Path to the HDC focus-order JSON file.                        | Defaults to `ccc/focusByHdc/<tree-filename>.json`; the matching original tree name can be inferred from `.processed` or `.processed.focus` filenames. |
+| `--out`       | No       | Output JSON file path.                                        | If omitted, use the default output path.                                                                                                              |
+| `--help`      | No       | No value                                                      | Print help.                                                                                                                                           |
 
 ### Default output paths
 
@@ -1002,12 +1002,12 @@ node tools\rule-detection.js --tree <processed-ui-tree-json> [--focus-hdc <json>
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--tree` | Yes | Path to JSON generated by `process-uitree` or `apply-focus`. | The input tree normally already contains fields such as `intercepted` and `accessibilityLevel`. |
-| `--focus-hdc` | No | Path to the HDC focus-order JSON file. | Defaults to `ccc/focusByHdc/<tree-filename>.json`; the matching original tree name can be inferred from `.processed` or `.processed.focus` filenames. |
-| `--out` | No | Output JSON file path. | If omitted, use the default output path. |
-| `--help` | No | No value | Print help. |
+| Parameter     | Required | Value                                                        | Description                                                                                                                                           |
+| ------------- | -------- | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--tree`      | Yes      | Path to JSON generated by `process-uitree` or `apply-focus`. | The input tree normally already contains fields such as `intercepted` and `accessibilityLevel`.                                                       |
+| `--focus-hdc` | No       | Path to the HDC focus-order JSON file.                       | Defaults to `ccc/focusByHdc/<tree-filename>.json`; the matching original tree name can be inferred from `.processed` or `.processed.focus` filenames. |
+| `--out`       | No       | Output JSON file path.                                       | If omitted, use the default output path.                                                                                                              |
+| `--help`      | No       | No value                                                     | Print help.                                                                                                                                           |
 
 ### Default output paths
 
@@ -1232,14 +1232,14 @@ python tools\draw-focus-boxes.py --tree <focused-ui-tree-json> --image <image-pa
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--tree` | Yes | Path to UI tree JSON containing `focus` fields. | The input tree must already contain `focus` fields. |
-| `--image` | Yes | Original screenshot path. | Any image format readable by Pillow is supported. |
-| `--out` | No | Output image path. | If omitted, use the default output path. |
-| `--width` | No | Positive integer, such as `1`, `3`, or `5`. | Rectangle outline width; default: `3`. |
-| `--space` | No | `auto` / `bounds` / `origBounds`. | Coordinate space; default: `auto`. |
-| `--help` | No | No value | Print help. |
+| Parameter | Required | Value                                           | Description                                         |
+| --------- | -------- | ----------------------------------------------- | --------------------------------------------------- |
+| `--tree`  | Yes      | Path to UI tree JSON containing `focus` fields. | The input tree must already contain `focus` fields. |
+| `--image` | Yes      | Original screenshot path.                       | Any image format readable by Pillow is supported.   |
+| `--out`   | No       | Output image path.                              | If omitted, use the default output path.            |
+| `--width` | No       | Positive integer, such as `1`, `3`, or `5`.     | Rectangle outline width; default: `3`.              |
+| `--space` | No       | `auto` / `bounds` / `origBounds`.               | Coordinate space; default: `auto`.                  |
+| `--help`  | No       | No value                                        | Print help.                                         |
 
 ### Choosing `--space`
 
@@ -1347,15 +1347,15 @@ python tools\draw-issues-boxes.py --rules <rule-detection-json> --image <focus-b
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--rules` | Yes | Path to JSON generated by `rule-detection`. | Read only its `issues` array and `inputTree`. |
-| `--image` | Yes | Path to an image containing green focus boxes. | Usually output from `draw-focus-boxes`. |
-| `--out` | No | Output image path. | If omitted, use the default output path. |
-| `--width` | No | Positive integer, such as `1`, `3`, or `5`. | Red rectangle outline width; default: `3`. |
-| `--padding` | No | Nonnegative integer, such as `0`, `4`, or `6`. | Outward expansion of each red box in pixels; default: `6`. |
-| `--space` | No | `auto` / `bounds` / `origBounds`. | Coordinate space; default: `auto`. |
-| `--help` | No | No value | Print help. |
+| Parameter   | Required | Value                                          | Description                                                |
+| ----------- | -------- | ---------------------------------------------- | ---------------------------------------------------------- |
+| `--rules`   | Yes      | Path to JSON generated by `rule-detection`.    | Read only its `issues` array and `inputTree`.              |
+| `--image`   | Yes      | Path to an image containing green focus boxes. | Usually output from `draw-focus-boxes`.                    |
+| `--out`     | No       | Output image path.                             | If omitted, use the default output path.                   |
+| `--width`   | No       | Positive integer, such as `1`, `3`, or `5`.    | Red rectangle outline width; default: `3`.                 |
+| `--padding` | No       | Nonnegative integer, such as `0`, `4`, or `6`. | Outward expansion of each red box in pixels; default: `6`. |
+| `--space`   | No       | `auto` / `bounds` / `origBounds`.              | Coordinate space; default: `auto`.                         |
+| `--help`    | No       | No value                                       | Print help.                                                |
 
 ### Choosing `--space`
 
@@ -1491,17 +1491,17 @@ python tools\pack-suspicion-data.py --rules <rules-json> --image <image-path> [-
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--rules` | Yes | Path to JSON generated by `rule-detection`. | Read its `suspicions` array and `inputTree`. |
-| `--image` | Yes | Original screenshot path. | Used to generate a separate annotated image for each candidate. |
-| `--tree` | No | Path to processed/focused tree JSON. | Defaults to `rules.inputTree`. |
-| `--root` | No | Path to the `.ets` root directory. | Required to package `code[]` for second-category candidates. |
-| `--out` | No | Output directory path. | If omitted, use the default output directory. |
-| `--width` | No | Positive integer, such as `3`, `5`, or `8`. | Red-box outline width in annotated images; default: `5`. |
-| `--padding` | No | Nonnegative integer, such as `4`, `8`, or `12`. | Outward expansion of red boxes in pixels; default: `8`. |
-| `--space` | No | `auto` / `bounds` / `origBounds`. | Coordinate space for annotated images; default: `auto`. |
-| `--help` | No | No value | Print help. |
+| Parameter   | Required | Value                                           | Description                                                     |
+| ----------- | -------- | ----------------------------------------------- | --------------------------------------------------------------- |
+| `--rules`   | Yes      | Path to JSON generated by `rule-detection`.     | Read its `suspicions` array and `inputTree`.                    |
+| `--image`   | Yes      | Original screenshot path.                       | Used to generate a separate annotated image for each candidate. |
+| `--tree`    | No       | Path to processed/focused tree JSON.            | Defaults to `rules.inputTree`.                                  |
+| `--root`    | No       | Path to the `.ets` root directory.              | Required to package `code[]` for second-category candidates.    |
+| `--out`     | No       | Output directory path.                          | If omitted, use the default output directory.                   |
+| `--width`   | No       | Positive integer, such as `3`, `5`, or `8`.     | Red-box outline width in annotated images; default: `5`.        |
+| `--padding` | No       | Nonnegative integer, such as `4`, `8`, or `12`. | Outward expansion of red boxes in pixels; default: `8`.         |
+| `--space`   | No       | `auto` / `bounds` / `origBounds`.               | Coordinate space for annotated images; default: `auto`.         |
+| `--help`    | No       | No value                                        | Print help.                                                     |
 
 ### Packaging rules
 
@@ -1684,19 +1684,19 @@ python tools\mllm-review-runner.py --input <suspicion-data-dir> [--api-key <zhip
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--input` | Yes | Path to a `suspicion-data` directory or its `suspicions.json`. | The tool locates `suspicions.json` and `images/` automatically. |
-| `--api-key` | No | Zhipu API key. | If omitted, read `ZHIPU_API_KEY` from the environment. |
-| `--model` | No | Model name, such as `glm-4.6v`. | Default: `glm-4.6v`. |
-| `--api-url` | No | Chat Completions endpoint URL. | Default: `https://open.bigmodel.cn/api/paas/v4/chat/completions`. |
-| `--out-dir` | No | Output directory. | Defaults to the input package directory, alongside `suspicions.json`. |
-| `--retry` | No | Nonnegative integer. | Additional attempts after failure; default: `1`, for at most 2 attempts in total. |
-| `--timeout` | No | Positive integer in seconds. | Timeout for a single HTTP request; default: `120`. |
-| `--temperature` | No | Floating-point number, such as `0.1`. | Temperature passed to the model. |
-| `--max-tokens` | No | Positive integer. | Maximum number of output tokens passed to the model. |
-| `--thinking` | No | `enabled` / `disabled`. | Whether to enable the model's thinking mode; default: `disabled`. |
-| `--limit` | No | Positive integer. | Process only the first `n` entries in `suspicions`, for debugging. |
+| Parameter       | Required | Value                                                          | Description                                                                       |
+| --------------- | -------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `--input`       | Yes      | Path to a `suspicion-data` directory or its `suspicions.json`. | The tool locates `suspicions.json` and `images/` automatically.                   |
+| `--api-key`     | No       | Zhipu API key.                                                 | If omitted, read `ZHIPU_API_KEY` from the environment.                            |
+| `--model`       | No       | Model name, such as `glm-4.6v`.                                | Default: `glm-4.6v`.                                                              |
+| `--api-url`     | No       | Chat Completions endpoint URL.                                 | Default: `https://open.bigmodel.cn/api/paas/v4/chat/completions`.                 |
+| `--out-dir`     | No       | Output directory.                                              | Defaults to the input package directory, alongside `suspicions.json`.             |
+| `--retry`       | No       | Nonnegative integer.                                           | Additional attempts after failure; default: `1`, for at most 2 attempts in total. |
+| `--timeout`     | No       | Positive integer in seconds.                                   | Timeout for a single HTTP request; default: `120`.                                |
+| `--temperature` | No       | Floating-point number, such as `0.1`.                          | Temperature passed to the model.                                                  |
+| `--max-tokens`  | No       | Positive integer.                                              | Maximum number of output tokens passed to the model.                              |
+| `--thinking`    | No       | `enabled` / `disabled`.                                        | Whether to enable the model's thinking mode; default: `disabled`.                 |
+| `--limit`       | No       | Positive integer.                                              | Process only the first `n` entries in `suspicions`, for debugging.                |
 
 ### Default output paths
 
@@ -1819,19 +1819,19 @@ python tools\final-detection-report.py --html-from-json <final-detection-report.
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--mllm` | Yes, for full generation | Path to `mllm-results.json`. | Read entries with `decision=true_error` or `decision=uncertain`. |
-| `--image` | Yes, for full generation | Path to an image with red issue boxes. | Usually output from `draw-issues-boxes`. |
-| `--rules` | Yes, for full generation | Path to JSON generated by `rule-detection`. | Read `issues`, the original `suspicions`, and `inputTree`. |
-| `--html-from-json` | Yes, for HTML-only regeneration | Path to an existing `final-detection-report.json`. | Generate HTML from the existing report without detection, drawing, or source-code queries. |
-| `--html-out` | No | HTML file path. | Used only with `--html-from-json`; defaults to overwriting `final-detection-report.html` alongside the input JSON. |
-| `--root` | No | `.ets` source root directory. | Enable source-location queries for the final findings. If omitted, preserve the previous behavior: no source queries and no `codeAddress` field. |
-| `--image-out` | No | Output path for the image with blue boxes. | Defaults to `ccc/suspicion-box-images/`. |
-| `--report-out` | No | Final report output directory, or a legacy report file path. | Defaults to `ccc/final-detection-report/<rules-name>.final-detection-report/`. |
-| `--width` | No | Positive integer. | Blue-box outline width; default: `4`. |
-| `--padding` | No | Nonnegative integer. | Outward expansion of blue boxes in pixels; default: `12`. |
-| `--space` | No | `auto` / `bounds` / `origBounds`. | Coordinate space; default: `auto`. |
+| Parameter          | Required                        | Value                                                        | Description                                                                                                                                      |
+| ------------------ | ------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `--mllm`           | Yes, for full generation        | Path to `mllm-results.json`.                                 | Read entries with `decision=true_error` or `decision=uncertain`.                                                                                 |
+| `--image`          | Yes, for full generation        | Path to an image with red issue boxes.                       | Usually output from `draw-issues-boxes`.                                                                                                         |
+| `--rules`          | Yes, for full generation        | Path to JSON generated by `rule-detection`.                  | Read `issues`, the original `suspicions`, and `inputTree`.                                                                                       |
+| `--html-from-json` | Yes, for HTML-only regeneration | Path to an existing `final-detection-report.json`.           | Generate HTML from the existing report without detection, drawing, or source-code queries.                                                       |
+| `--html-out`       | No                              | HTML file path.                                              | Used only with `--html-from-json`; defaults to overwriting `final-detection-report.html` alongside the input JSON.                               |
+| `--root`           | No                              | `.ets` source root directory.                                | Enable source-location queries for the final findings. If omitted, preserve the previous behavior: no source queries and no `codeAddress` field. |
+| `--image-out`      | No                              | Output path for the image with blue boxes.                   | Defaults to `ccc/suspicion-box-images/`.                                                                                                         |
+| `--report-out`     | No                              | Final report output directory, or a legacy report file path. | Defaults to `ccc/final-detection-report/<rules-name>.final-detection-report/`.                                                                   |
+| `--width`          | No                              | Positive integer.                                            | Blue-box outline width; default: `4`.                                                                                                            |
+| `--padding`        | No                              | Nonnegative integer.                                         | Outward expansion of blue boxes in pixels; default: `12`.                                                                                        |
+| `--space`          | No                              | `auto` / `bounds` / `origBounds`.                            | Coordinate space; default: `auto`.                                                                                                               |
 
 ### Default output paths
 
@@ -1892,118 +1892,118 @@ This is the primary and most complete report file; read it first.
 
 Top-level fields:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `reportId` | string | Identifier for this final report, currently derived from the blue-box image filename without its extension. |
-| `generatedAt` | string | Report generation time in UTC ISO 8601 format. |
-| `input` | object | Paths to the input files used by this final report. |
-| `output` | object | Paths to files generated for this final report. |
-| `summary` | object | Summary statistics for a quick overview of result counts. |
-| `issues` | array | First-category issues, taken directly from `rule-detection.issues`. |
-| `suspicions` | array | Second-category findings, retaining only entries judged by the MLLM as `true_error` or `uncertain`. |
+| Field         | Type   | Description                                                                                                 |
+| ------------- | ------ | ----------------------------------------------------------------------------------------------------------- |
+| `reportId`    | string | Identifier for this final report, currently derived from the blue-box image filename without its extension. |
+| `generatedAt` | string | Report generation time in UTC ISO 8601 format.                                                              |
+| `input`       | object | Paths to the input files used by this final report.                                                         |
+| `output`      | object | Paths to files generated for this final report.                                                             |
+| `summary`     | object | Summary statistics for a quick overview of result counts.                                                   |
+| `issues`      | array  | First-category issues, taken directly from `rule-detection.issues`.                                         |
+| `suspicions`  | array  | Second-category findings, retaining only entries judged by the MLLM as `true_error` or `uncertain`.         |
 
 Fields in `input`:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `input.rules` | string | Path to the input `rule-detection` results. |
-| `input.mllm` | string | Path to the input `mllm-results.json`. |
-| `input.issuesImage` | string | Path to the input image with red boxes, usually output from `draw-issues-boxes`. |
-| `input.etsRoot` | string | `.ets` source root directory specified through `--root`; absent when `--root` is omitted. |
+| Field               | Type   | Description                                                                               |
+| ------------------- | ------ | ----------------------------------------------------------------------------------------- |
+| `input.rules`       | string | Path to the input `rule-detection` results.                                               |
+| `input.mllm`        | string | Path to the input `mllm-results.json`.                                                    |
+| `input.issuesImage` | string | Path to the input image with red boxes, usually output from `draw-issues-boxes`.          |
+| `input.etsRoot`     | string | `.ets` source root directory specified through `--root`; absent when `--root` is omitted. |
 
 Fields in `output`:
 
-| Field | Type | Description |
-| --- | --- | --- |
+| Field                      | Type   | Description                                |
+| -------------------------- | ------ | ------------------------------------------ |
 | `output.suspicionBoxImage` | string | Output path for the image with blue boxes. |
-| `output.reportDir` | string | Path to the final report directory. |
-| `output.reportJson` | string | Path to `final-detection-report.json`. |
-| `output.reportJsonl` | string | Path to `final-detection-report.jsonl`. |
-| `output.reportCsv` | string | Path to `final-detection-report.csv`. |
-| `output.reportHtml` | string | Path to `final-detection-report.html`. |
+| `output.reportDir`         | string | Path to the final report directory.        |
+| `output.reportJson`        | string | Path to `final-detection-report.json`.     |
+| `output.reportJsonl`       | string | Path to `final-detection-report.jsonl`.    |
+| `output.reportCsv`         | string | Path to `final-detection-report.csv`.      |
+| `output.reportHtml`        | string | Path to `final-detection-report.html`.     |
 
 Fields in `summary`:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `summary.issueCount` | number | Number of `issues` retained in the final report. |
-| `summary.flaggedSuspicionCount` | number | Number of `suspicions` retained in the final report. |
-| `summary.mllmReviewedCount` | number | Number of `suspicions` actually reviewed by the MLLM. |
-| `summary.mllmTrueErrorCount` | number | Number of entries judged as `true_error` by the MLLM. |
-| `summary.mllmFalsePositiveCount` | number | Number of entries judged as `false_positive` by the MLLM. |
-| `summary.mllmUncertainCount` | number | Number of entries judged as `uncertain` by the MLLM. |
-| `summary.ruleSuspicionCount` | number | Total number of `suspicions` in the original `rule-detection` output, before MLLM filtering. |
-| `summary.codeAddressExactCount` | number | Number of findings with exact source locations for the problem node, when `--root` is provided. |
-| `summary.codeAddressRelatedCount` | number | Number of findings with related source locations resolved through ancestors or system owner keys, when `--root` is provided. |
-| `summary.codeAddressUnresolvedCount` | number | Number of findings without reliably resolved source locations, when `--root` is provided. |
+| Field                                | Type   | Description                                                                                                                  |
+| ------------------------------------ | ------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| `summary.issueCount`                 | number | Number of `issues` retained in the final report.                                                                             |
+| `summary.flaggedSuspicionCount`      | number | Number of `suspicions` retained in the final report.                                                                         |
+| `summary.mllmReviewedCount`          | number | Number of `suspicions` actually reviewed by the MLLM.                                                                        |
+| `summary.mllmTrueErrorCount`         | number | Number of entries judged as `true_error` by the MLLM.                                                                        |
+| `summary.mllmFalsePositiveCount`     | number | Number of entries judged as `false_positive` by the MLLM.                                                                    |
+| `summary.mllmUncertainCount`         | number | Number of entries judged as `uncertain` by the MLLM.                                                                         |
+| `summary.ruleSuspicionCount`         | number | Total number of `suspicions` in the original `rule-detection` output, before MLLM filtering.                                 |
+| `summary.codeAddressExactCount`      | number | Number of findings with exact source locations for the problem node, when `--root` is provided.                              |
+| `summary.codeAddressRelatedCount`    | number | Number of findings with related source locations resolved through ancestors or system owner keys, when `--root` is provided. |
+| `summary.codeAddressUnresolvedCount` | number | Number of findings without reliably resolved source locations, when `--root` is provided.                                    |
 
 Fields in each `issues[]` entry:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `issues[].reportIndex` | number | Sequential index in the final report, starting at `1`. |
-| `issues[].findingId` | string | Stable unique ID of the rule finding, normally `ruleId:accessibilityId`. |
-| `issues[].nodeId` | string | `accessibilityId` of the problem node. |
-| `issues[].accessibilityId` | string | Original `accessibilityId` of the problem node. |
-| `issues[].key` | string | `key` of the problem node; may be empty if the original node has no key. |
-| `issues[].type` | string | Node component type, such as `Text`, `Row`, or `Column`. |
-| `issues[].hierarchy` | string | The node's `hierarchy` path in the original UI tree. |
-| `issues[].bounds` | string | Node rectangle in the `bounds` coordinate space. |
-| `issues[].origBounds` | string | Node rectangle in the `origBounds` coordinate space. |
-| `issues[].ruleId` | string | Matched first-category rule ID, such as `R4-B` or `R1` through `R4-A`. |
-| `issues[].problemType` | string | Problem category associated with the rule, such as missing focus or redundant focus. |
-| `issues[].comment` | string | Brief explanation from the rule-detection stage. |
-| `issues[].codeAddress` | object | Source-location result when `--root` is provided; see the `codeAddress` structure below. |
+| Field                      | Type   | Description                                                                              |
+| -------------------------- | ------ | ---------------------------------------------------------------------------------------- |
+| `issues[].reportIndex`     | number | Sequential index in the final report, starting at `1`.                                   |
+| `issues[].findingId`       | string | Stable unique ID of the rule finding, normally `ruleId:accessibilityId`.                 |
+| `issues[].nodeId`          | string | `accessibilityId` of the problem node.                                                   |
+| `issues[].accessibilityId` | string | Original `accessibilityId` of the problem node.                                          |
+| `issues[].key`             | string | `key` of the problem node; may be empty if the original node has no key.                 |
+| `issues[].type`            | string | Node component type, such as `Text`, `Row`, or `Column`.                                 |
+| `issues[].hierarchy`       | string | The node's `hierarchy` path in the original UI tree.                                     |
+| `issues[].bounds`          | string | Node rectangle in the `bounds` coordinate space.                                         |
+| `issues[].origBounds`      | string | Node rectangle in the `origBounds` coordinate space.                                     |
+| `issues[].ruleId`          | string | Matched first-category rule ID, such as `R4-B` or `R1` through `R4-A`.                   |
+| `issues[].problemType`     | string | Problem category associated with the rule, such as missing focus or redundant focus.     |
+| `issues[].comment`         | string | Brief explanation from the rule-detection stage.                                         |
+| `issues[].codeAddress`     | object | Source-location result when `--root` is provided; see the `codeAddress` structure below. |
 
 Fields in each `suspicions[]` entry:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `suspicions[].reportIndex` | number | Sequential index in the final report, starting at `1`; also corresponds to the label on the image with blue boxes. |
-| `suspicions[].findingId` | string | Stable unique ID of a finding judged as `true_error` or `uncertain` by the MLLM. |
-| `suspicions[].suspicionKey` | string | Compatibility field, currently identical to `findingId`. |
-| `suspicions[].nodeId` | string | `accessibilityId` of the target node. |
-| `suspicions[].accessibilityId` | string | Original `accessibilityId` of the target node. |
-| `suspicions[].key` | string | Source `key` of the target node, used to locate `.ets` code. |
-| `suspicions[].type` | string | Node component type. |
-| `suspicions[].hierarchy` | string | The node's `hierarchy` path in the original UI tree. |
-| `suspicions[].bounds` | string | Node rectangle in the `bounds` coordinate space. |
-| `suspicions[].origBounds` | string | Node rectangle in the `origBounds` coordinate space. |
-| `suspicions[].ruleId` | string | Matched second-category rule ID, such as `R5-A`, `R5-B`, `R5-C`, `R5-D`, `R6-A`, `R7-A`, `R7-B`, or `R7-C`. |
-| `suspicions[].problemType` | string | Problem type associated with the rule. |
-| `suspicions[].ruleComment` | string | Explanation from the original rule-detection stage. |
-| `suspicions[].decision` | string | Final MLLM decision: either `true_error` or `uncertain`, since `false_positive` entries are excluded from the final report. |
-| `suspicions[].errorType` | string | Detailed error type assigned by the MLLM, such as `focus_redundancy` or `wrong_split`. |
-| `suspicions[].severity` | string | Severity assigned by the MLLM, such as `low`, `medium`, or `high`. |
-| `suspicions[].confidence` | number | MLLM confidence in this judgment, usually between `0.0` and `1.0`. |
-| `suspicions[].evidence` | array | Evidence points extracted by the MLLM, usually 1 to 3 items. |
-| `suspicions[].expectedFocus` | string | Focus structure or intended screen-reader behavior considered more appropriate by the MLLM. |
-| `suspicions[].repairAction` | string | Repair action type suggested by the MLLM, such as `set_accessibility_group_true`. |
-| `suspicions[].repairTargetKey` | string | `key` of the node the MLLM recommends modifying first. |
-| `suspicions[].repairSuggestion` | string | Human-readable repair suggestion. |
-| `suspicions[].runnerStatus` | string | MLLM review execution status, commonly `ok`; may indicate a fallback after an error. |
-| `suspicions[].imagePath` | string | Relative path to this `suspicion` entry's local annotated image within the `suspicion-data` package. |
-| `suspicions[].runnerError` | string | Error information from this MLLM review, if any; normally an empty string. |
-| `suspicions[].codeAddress` | object | Source-location result when `--root` is provided; see the `codeAddress` structure below. |
+| Field                           | Type   | Description                                                                                                                 |
+| ------------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------- |
+| `suspicions[].reportIndex`      | number | Sequential index in the final report, starting at `1`; also corresponds to the label on the image with blue boxes.          |
+| `suspicions[].findingId`        | string | Stable unique ID of a finding judged as `true_error` or `uncertain` by the MLLM.                                            |
+| `suspicions[].suspicionKey`     | string | Compatibility field, currently identical to `findingId`.                                                                    |
+| `suspicions[].nodeId`           | string | `accessibilityId` of the target node.                                                                                       |
+| `suspicions[].accessibilityId`  | string | Original `accessibilityId` of the target node.                                                                              |
+| `suspicions[].key`              | string | Source `key` of the target node, used to locate `.ets` code.                                                                |
+| `suspicions[].type`             | string | Node component type.                                                                                                        |
+| `suspicions[].hierarchy`        | string | The node's `hierarchy` path in the original UI tree.                                                                        |
+| `suspicions[].bounds`           | string | Node rectangle in the `bounds` coordinate space.                                                                            |
+| `suspicions[].origBounds`       | string | Node rectangle in the `origBounds` coordinate space.                                                                        |
+| `suspicions[].ruleId`           | string | Matched second-category rule ID, such as `R5-A`, `R5-B`, `R5-C`, `R5-D`, `R6-A`, `R7-A`, `R7-B`, or `R7-C`.                 |
+| `suspicions[].problemType`      | string | Problem type associated with the rule.                                                                                      |
+| `suspicions[].ruleComment`      | string | Explanation from the original rule-detection stage.                                                                         |
+| `suspicions[].decision`         | string | Final MLLM decision: either `true_error` or `uncertain`, since `false_positive` entries are excluded from the final report. |
+| `suspicions[].errorType`        | string | Detailed error type assigned by the MLLM, such as `focus_redundancy` or `wrong_split`.                                      |
+| `suspicions[].severity`         | string | Severity assigned by the MLLM, such as `low`, `medium`, or `high`.                                                          |
+| `suspicions[].confidence`       | number | MLLM confidence in this judgment, usually between `0.0` and `1.0`.                                                          |
+| `suspicions[].evidence`         | array  | Evidence points extracted by the MLLM, usually 1 to 3 items.                                                                |
+| `suspicions[].expectedFocus`    | string | Focus structure or intended screen-reader behavior considered more appropriate by the MLLM.                                 |
+| `suspicions[].repairAction`     | string | Repair action type suggested by the MLLM, such as `set_accessibility_group_true`.                                           |
+| `suspicions[].repairTargetKey`  | string | `key` of the node the MLLM recommends modifying first.                                                                      |
+| `suspicions[].repairSuggestion` | string | Human-readable repair suggestion.                                                                                           |
+| `suspicions[].runnerStatus`     | string | MLLM review execution status, commonly `ok`; may indicate a fallback after an error.                                        |
+| `suspicions[].imagePath`        | string | Relative path to this `suspicion` entry's local annotated image within the `suspicion-data` package.                        |
+| `suspicions[].runnerError`      | string | Error information from this MLLM review, if any; normally an empty string.                                                  |
+| `suspicions[].codeAddress`      | object | Source-location result when `--root` is provided; see the `codeAddress` structure below.                                    |
 
 Fields in `codeAddress`:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `resolution` | string | `exact`, `related`, or `unresolved`. |
-| `strategy` | string | `self_key`, `ancestor_key`, `owner_key`, or `unresolved`. |
-| `sourceKey` | string | Original key in the UI tree used for inference. |
-| `queryKey` | string | Key actually passed to `add-arkui-keys --find-key`. |
-| `filePath` | string | Absolute path to the uniquely matched `.ets` file; empty when unresolved. |
-| `relativePath` | string | Source path relative to `--root`. |
-| `componentName` | string | Name of the matched ArkUI component. |
-| `startLine` | number/null | First line of the component's source code. |
-| `startColumn` | number/null | Starting column of the component's source code. |
-| `endLine` | number/null | Last line of the component's source code. |
-| `matchCount` | number | Number of matches returned by the key query used for this result. |
-| `message` | string | Explanation when the location is unresolved or ambiguous. |
-| `attemptedKeys` | array | Keys queried for this finding, in order. |
-| `matches` | array | Candidate source locations returned by the query; normally one entry for an exact or related resolution. |
+| Field           | Type        | Description                                                                                              |
+| --------------- | ----------- | -------------------------------------------------------------------------------------------------------- |
+| `resolution`    | string      | `exact`, `related`, or `unresolved`.                                                                     |
+| `strategy`      | string      | `self_key`, `ancestor_key`, `owner_key`, or `unresolved`.                                                |
+| `sourceKey`     | string      | Original key in the UI tree used for inference.                                                          |
+| `queryKey`      | string      | Key actually passed to `add-arkui-keys --find-key`.                                                      |
+| `filePath`      | string      | Absolute path to the uniquely matched `.ets` file; empty when unresolved.                                |
+| `relativePath`  | string      | Source path relative to `--root`.                                                                        |
+| `componentName` | string      | Name of the matched ArkUI component.                                                                     |
+| `startLine`     | number/null | First line of the component's source code.                                                               |
+| `startColumn`   | number/null | Starting column of the component's source code.                                                          |
+| `endLine`       | number/null | Last line of the component's source code.                                                                |
+| `matchCount`    | number      | Number of matches returned by the key query used for this result.                                        |
+| `message`       | string      | Explanation when the location is unresolved or ambiguous.                                                |
+| `attemptedKeys` | array       | Keys queried for this finding, in order.                                                                 |
+| `matches`       | array       | Candidate source locations returned by the query; normally one entry for an exact or related resolution. |
 
 #### D. Fields in `final-detection-report.jsonl` / `final-detection-report.csv`
 
@@ -2015,34 +2015,34 @@ These files contain flattened, per-record versions of the final report:
 
 Both files use the same fields for each record:
 
-| Field | Type | Description |
-| --- | --- | --- |
-| `index` | number | Overall sequential index in the flattened report, starting at `1`, across both `issue/suspicion` sections. |
-| `section` | string | Record category: `issue` or `suspicion`. |
-| `reportIndex` | number | Corresponding `reportIndex` in the original `issues[]` or `suspicions[]`. |
-| `findingId` | string | Stable unique finding ID. |
-| `nodeId` | string | Node `accessibilityId`. |
-| `accessibilityId` | string | Original node `accessibilityId`. |
-| `key` | string | Node source `key`. |
-| `ruleId` | string | Rule ID. |
-| `problemType` | string | Problem type name. |
-| `type` | string | Component type. |
-| `hierarchy` | string | The node's `hierarchy` path in the original UI tree. |
-| `bounds` | string | Rectangle in the `bounds` coordinate space. |
-| `origBounds` | string | Rectangle in the `origBounds` coordinate space. |
-| `comment` | string | Rule explanation for an `issue` record; `ruleComment` for a `suspicion` record. |
-| `decision` | string | Populated only for `suspicion` records; empty for `issue` records. |
-| `errorType` | string | Populated only for `suspicion` records; empty for `issue` records. |
-| `severity` | string | Populated only for `suspicion` records; empty for `issue` records. |
-| `confidence` | number/string | Populated only for `suspicion` records; empty for `issue` records. |
-| `evidence` | array/string | An array in `jsonl`; joined into a single text string in `csv`, with entries separated by ` \| `. |
-| `expectedFocus` | string | Populated only for `suspicion` records. |
-| `repairAction` | string | Populated only for `suspicion` records. |
-| `repairTargetKey` | string | Populated only for `suspicion` records. |
-| `repairSuggestion` | string | Populated only for `suspicion` records. |
-| `runnerStatus` | string | Populated only for `suspicion` records. |
-| `imagePath` | string | Populated only for `suspicion` records; points to a local image in `suspicion-data`. |
-| `runnerError` | string | Populated only for `suspicion` records; normally empty when no error occurs. |
+| Field              | Type          | Description                                                                                                |
+| ------------------ | ------------- | ---------------------------------------------------------------------------------------------------------- |
+| `index`            | number        | Overall sequential index in the flattened report, starting at `1`, across both `issue/suspicion` sections. |
+| `section`          | string        | Record category: `issue` or `suspicion`.                                                                   |
+| `reportIndex`      | number        | Corresponding `reportIndex` in the original `issues[]` or `suspicions[]`.                                  |
+| `findingId`        | string        | Stable unique finding ID.                                                                                  |
+| `nodeId`           | string        | Node `accessibilityId`.                                                                                    |
+| `accessibilityId`  | string        | Original node `accessibilityId`.                                                                           |
+| `key`              | string        | Node source `key`.                                                                                         |
+| `ruleId`           | string        | Rule ID.                                                                                                   |
+| `problemType`      | string        | Problem type name.                                                                                         |
+| `type`             | string        | Component type.                                                                                            |
+| `hierarchy`        | string        | The node's `hierarchy` path in the original UI tree.                                                       |
+| `bounds`           | string        | Rectangle in the `bounds` coordinate space.                                                                |
+| `origBounds`       | string        | Rectangle in the `origBounds` coordinate space.                                                            |
+| `comment`          | string        | Rule explanation for an `issue` record; `ruleComment` for a `suspicion` record.                            |
+| `decision`         | string        | Populated only for `suspicion` records; empty for `issue` records.                                         |
+| `errorType`        | string        | Populated only for `suspicion` records; empty for `issue` records.                                         |
+| `severity`         | string        | Populated only for `suspicion` records; empty for `issue` records.                                         |
+| `confidence`       | number/string | Populated only for `suspicion` records; empty for `issue` records.                                         |
+| `evidence`         | array/string  | An array in `jsonl`; joined into a single text string in `csv`, with entries separated by `\|`.            |
+| `expectedFocus`    | string        | Populated only for `suspicion` records.                                                                    |
+| `repairAction`     | string        | Populated only for `suspicion` records.                                                                    |
+| `repairTargetKey`  | string        | Populated only for `suspicion` records.                                                                    |
+| `repairSuggestion` | string        | Populated only for `suspicion` records.                                                                    |
+| `runnerStatus`     | string        | Populated only for `suspicion` records.                                                                    |
+| `imagePath`        | string        | Populated only for `suspicion` records; points to a local image in `suspicion-data`.                       |
+| `runnerError`      | string        | Populated only for `suspicion` records; normally empty when no error occurs.                               |
 
 When `--root` is provided, each `jsonl` record also includes the complete `codeAddress` object; `csv` adds:
 
@@ -2149,24 +2149,24 @@ node tools\run-uitree-pipeline.js --root <ets-root> --tree <ui-tree-json> --imag
 
 ### Parameters
 
-| Parameter | Required | Value | Description |
-| --- | --- | --- | --- |
-| `--root` | Yes | Path to the `.ets` root directory. | Passed to `pack-suspicion-data` for source context and to `final-detection-report` for the final findings' `Code address`; `process-uitree` no longer uses it to populate attributes. |
-| `--tree` | No | UI tree JSON file path. | Manual input mode only; must be provided together with `--image`. |
-| `--image` | No | Original UI screenshot path. | Manual input mode only; must be provided together with `--tree`. |
-| `--device` | No | Device ID listed by `hdc list targets`. | Automatic capture mode only; if omitted, select the only connected device. |
-| `--prefix` | No | Capture output filename prefix, without an extension. | Automatic capture mode only; if omitted, generate `ui_<date>_<timestamp>_<index>`. |
-| `--apply-focus` | No | No value. | Insert the legacy `apply-focus` stage, which is skipped by default. |
-| `--out` | No | Output path for the image with red issue boxes. | If omitted, use the default path. This refers to the red-box image from `draw-issues-boxes`, not the final blue-box image. |
-| `--width` | No | Positive integer, such as `1`, `3`, or `5`. | Passed to `draw-focus-boxes`, `draw-issues-boxes`, `pack-suspicion-data`, and `final-detection-report` to control outline width. |
-| `--space` | No | `auto` / `bounds` / `origBounds`. | Passed to `draw-focus-boxes`, `draw-issues-boxes`, `pack-suspicion-data`, and `final-detection-report` to control coordinate space. |
-| `--review-api-key` | No | Zhipu API key. | Passed to `mllm-review-runner`; if omitted, read `ZHIPU_API_KEY` from the environment. |
-| `--review-model` | No | Model name, such as `glm-4.6v`. | Passed to `mllm-review-runner`. |
-| `--review-limit` | No | Positive integer. | Passed to `mllm-review-runner` to review only the first `n` entries in `suspicions`. |
-| `--review-thinking` | No | `enabled` / `disabled`. | Passed to `mllm-review-runner`. |
-| `--review-timeout` | No | Positive integer in seconds. | Passed to `mllm-review-runner` to set the timeout for each MLLM HTTP request. |
-| `--review-retry` | No | Nonnegative integer. | Passed to `mllm-review-runner` to set additional retry attempts after a candidate review fails. |
-| `--help` | No | No value | Print help. |
+| Parameter           | Required | Value                                                 | Description                                                                                                                                                                           |
+| ------------------- | -------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--root`            | Yes      | Path to the `.ets` root directory.                    | Passed to `pack-suspicion-data` for source context and to `final-detection-report` for the final findings' `Code address`; `process-uitree` no longer uses it to populate attributes. |
+| `--tree`            | No       | UI tree JSON file path.                               | Manual input mode only; must be provided together with `--image`.                                                                                                                     |
+| `--image`           | No       | Original UI screenshot path.                          | Manual input mode only; must be provided together with `--tree`.                                                                                                                      |
+| `--device`          | No       | Device ID listed by `hdc list targets`.               | Automatic capture mode only; if omitted, select the only connected device.                                                                                                            |
+| `--prefix`          | No       | Capture output filename prefix, without an extension. | Automatic capture mode only; if omitted, generate `ui_<date>_<timestamp>_<index>`.                                                                                                    |
+| `--apply-focus`     | No       | No value.                                             | Insert the legacy `apply-focus` stage, which is skipped by default.                                                                                                                   |
+| `--out`             | No       | Output path for the image with red issue boxes.       | If omitted, use the default path. This refers to the red-box image from `draw-issues-boxes`, not the final blue-box image.                                                            |
+| `--width`           | No       | Positive integer, such as `1`, `3`, or `5`.           | Passed to `draw-focus-boxes`, `draw-issues-boxes`, `pack-suspicion-data`, and `final-detection-report` to control outline width.                                                      |
+| `--space`           | No       | `auto` / `bounds` / `origBounds`.                     | Passed to `draw-focus-boxes`, `draw-issues-boxes`, `pack-suspicion-data`, and `final-detection-report` to control coordinate space.                                                   |
+| `--review-api-key`  | No       | Zhipu API key.                                        | Passed to `mllm-review-runner`; if omitted, read `ZHIPU_API_KEY` from the environment.                                                                                                |
+| `--review-model`    | No       | Model name, such as `glm-4.6v`.                       | Passed to `mllm-review-runner`.                                                                                                                                                       |
+| `--review-limit`    | No       | Positive integer.                                     | Passed to `mllm-review-runner` to review only the first `n` entries in `suspicions`.                                                                                                  |
+| `--review-thinking` | No       | `enabled` / `disabled`.                               | Passed to `mllm-review-runner`.                                                                                                                                                       |
+| `--review-timeout`  | No       | Positive integer in seconds.                          | Passed to `mllm-review-runner` to set the timeout for each MLLM HTTP request.                                                                                                         |
+| `--review-retry`    | No       | Nonnegative integer.                                  | Passed to `mllm-review-runner` to set additional retry attempts after a candidate review fails.                                                                                       |
+| `--help`            | No       | No value                                              | Print help.                                                                                                                                                                           |
 
 Constraints:
 
@@ -2423,12 +2423,12 @@ node tools\history-data.js clear [--dry-run]
 
 ### Commands
 
-| Command | Description |
-| --- | --- |
-| `init` | Create missing empty directories with matching names under `tmp/historyData/`; do not move any stage outputs. |
-| `archive` | Move the direct contents of each output folder under the `ccc/` root to its corresponding folder in `tmp/historyData/`. |
-| `clear` | Clear archived contents from the corresponding folders in `tmp/historyData/`, preserving the directory structure. |
-| `--dry-run` | Preview what would be created, moved, or deleted without modifying files. |
+| Command     | Description                                                                                                             |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------- |
+| `init`      | Create missing empty directories with matching names under `tmp/historyData/`; do not move any stage outputs.           |
+| `archive`   | Move the direct contents of each output folder under the `ccc/` root to its corresponding folder in `tmp/historyData/`. |
+| `clear`     | Clear archived contents from the corresponding folders in `tmp/historyData/`, preserving the directory structure.       |
+| `--dry-run` | Preview what would be created, moved, or deleted without modifying files.                                               |
 
 ### Notes
 
