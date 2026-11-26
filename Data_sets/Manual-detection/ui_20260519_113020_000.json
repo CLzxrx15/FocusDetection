@@ -1,0 +1,85 @@
+{
+  "pagePath": "views/Learn/LearnTarget",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT41,0,0,1,0,0,0",
+      "targetType": "Column",
+      "accessibilityId": "1039",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT41,0,0,1,0,0,1",
+      "targetType": "Stack",
+      "accessibilityId": "1042",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT41,0,0,1,3,1,0,0,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "1116",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT41,0,0,1,3,1,0,1,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "1123",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT41,0,0,1,3,1,0,2,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "1130",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "006",
+      "targetHierarchy": "ROOT41,0,0,1,3,1,0,3,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "1137",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "007",
+      "targetHierarchy": "ROOT41,0,0,1,3,1,0,4,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "1144",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "008",
+      "targetHierarchy": "ROOT41,0,0,1,3,1,0,5,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "1151",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

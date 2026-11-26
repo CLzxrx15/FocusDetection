@@ -1,0 +1,15 @@
+{
+  "pagePath": "pages/NavProvider/NavigationPage",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT40,0,0,0,1,0,1,0,0,1,0,3,0",
+      "targetType": "Row",
+      "accessibilityId": "363",
+      "problemType": "图文合并交互可疑",
+      "ruleId": "R7-B",
+      "severity": "",
+      "rationale": "子组件中包含重要交互意图的图标，但未被描述，聚合后文本无法完整表达点击行为，存在无障碍使用障碍风险"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT37,0,1,1,0,0,3,0,0",
+      "targetType": "BarItem",
+      "accessibilityId": "1388",
+      "problemType": "焦点缺失",
+      "ruleId": "R2",
+      "severity": "",
+      "rationale": "祖、父节点\"accessibilityGroup\": \"true\"截获了具有交互属性的组件，具有交互性组件不应进行无障碍屏蔽,不然视障用户无法感知到这个组件的存在，如果不想让交互组件交互，推荐组件单独使用.enabled(false)属性"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT37,0,1,1,0,0,3,1,0",
+      "targetType": "BarItem",
+      "accessibilityId": "1391",
+      "problemType": "焦点缺失",
+      "ruleId": "R2",
+      "severity": "",
+      "rationale": "祖、父节点\"accessibilityGroup\": \"true\"截获了具有交互属性的组件，具有交互性组件不应进行无障碍屏蔽,不然视障用户无法感知到这个组件的存在，如果不想让交互组件交互，推荐组件单独使用.enabled(false)属性"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT37,0,1,1,0,0,3,2,0",
+      "targetType": "BarItem",
+      "accessibilityId": "1394",
+      "problemType": "焦点缺失",
+      "ruleId": "R2",
+      "severity": "",
+      "rationale": "祖、父节点\"accessibilityGroup\": \"true\"截获了具有交互属性的组件，具有交互性组件不应进行无障碍屏蔽,不然视障用户无法感知到这个组件的存在，如果不想让交互组件交互，推荐组件单独使用.enabled(false)属性"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT37,0,1,1,0,0",
+      "targetType": "TitleBar",
+      "accessibilityId": "1322",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

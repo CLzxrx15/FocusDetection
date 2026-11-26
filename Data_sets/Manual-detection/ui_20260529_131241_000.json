@@ -1,0 +1,36 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT51,1,0,0,1,0,2,0,0,0,1,0,0",
+      "targetType": "Text",
+      "accessibilityId": "3298534883358",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT51,1,0,0,1,0,2,0,0,0,1,0,1",
+      "targetType": "SymbolGlyph",
+      "accessibilityId": "3298534883359",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "006",
+      "targetHierarchy": "ROOT51,1,0,0,1,0,2,0,0,0,1,1",
+      "targetType": "Text",
+      "accessibilityId": "3298534883360",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    }
+  ]
+}

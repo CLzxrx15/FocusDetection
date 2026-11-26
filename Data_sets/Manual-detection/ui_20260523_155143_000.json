@@ -1,0 +1,35 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT37,0,1,0,1,0,2,0",
+      "targetType": "Column",
+      "accessibilityId": "27",
+      "problemType": "父子嵌套交互可疑",
+      "ruleId": "R6-A",
+      "severity": "medium",
+      "rationale": "如果容器组件和子组件的交互效果一致（如.onClick属性内部一致），屏幕朗读会依次给容器组件和子组件焦点，但他们交互效果一致。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT37,0,1,0,1,0,2,1",
+      "targetType": "Column",
+      "accessibilityId": "31",
+      "problemType": "父子嵌套交互可疑",
+      "ruleId": "R6-A",
+      "severity": "medium",
+      "rationale": "如果容器组件和子组件的交互效果一致（如.onClick属性内部一致），屏幕朗读会依次给容器组件和子组件焦点，但他们交互效果一致。"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT37,0,1,0,1,0,2,2",
+      "targetType": "Column",
+      "accessibilityId": "35",
+      "problemType": "父子嵌套交互可疑",
+      "ruleId": "R6-A",
+      "severity": "medium",
+      "rationale": "如果容器组件和子组件的交互效果一致（如.onClick属性内部一致），屏幕朗读会依次给容器组件和子组件焦点，但他们交互效果一致。"
+    }
+  ]
+}

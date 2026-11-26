@@ -1,0 +1,25 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT54,0,0,0,1,0,0,0,1,0,0,1,3,0,0,1,1",
+      "targetType": "Row",
+      "accessibilityId": "162",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT54,0,0,0,1,0,0,0,1,0,0,1,4,0,0,1",
+      "targetType": "Column",
+      "accessibilityId": "176",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

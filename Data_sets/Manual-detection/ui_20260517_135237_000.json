@@ -1,0 +1,55 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT38,0,0,0,0,0,0,1,0",
+      "targetType": "Button",
+      "accessibilityId": "210",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT38,0,0,0,0,0,0,1,1",
+      "targetType": "Button",
+      "accessibilityId": "212",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT38,0,0,0,0,0,0,2,0",
+      "targetType": "Button",
+      "accessibilityId": "217",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT38,0,0,0,0,0,1,0,0,0,0,0,6,0",
+      "targetType": "Text",
+      "accessibilityId": "169",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT38,0,0,1,0",
+      "targetType": "Column",
+      "accessibilityId": "7",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

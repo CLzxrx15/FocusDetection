@@ -1,0 +1,45 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT37,0,1,1,0,0,3,0,0",
+      "targetType": "BarItem",
+      "accessibilityId": "926",
+      "problemType": "焦点缺失",
+      "ruleId": "R2",
+      "severity": "",
+      "rationale": "祖、父节点\"accessibilityGroup\": \"true\"截获了具有交互属性的组件，具有交互性组件不应进行无障碍屏蔽,不然视障用户无法感知到这个组件的存在，如果不想让交互组件交互，推荐组件单独使用.enabled(false)属性"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT37,0,1,1,0,0",
+      "targetType": "TitleBar",
+      "accessibilityId": "808",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT37,0,1,1,0,1,0,0,1,0",
+      "targetType": "Row",
+      "accessibilityId": "849",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT37,0,1,1,0,1,0,0,1,2",
+      "targetType": "Stack",
+      "accessibilityId": "854",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-A",
+      "severity": "medium",
+      "rationale": "如果子组件的text语义不连续或连续朗读文本内容过长，父组件属于焦点冗余，子组件属于焦点缺失。"
+    }
+  ]
+}

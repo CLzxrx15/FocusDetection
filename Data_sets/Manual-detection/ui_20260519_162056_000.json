@@ -1,0 +1,95 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,0,0,0,1",
+      "targetType": "Column",
+      "accessibilityId": "531",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,0,0,1,1",
+      "targetType": "Column",
+      "accessibilityId": "536",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,1,0,0,1",
+      "targetType": "Column",
+      "accessibilityId": "555",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,1,0,1,0",
+      "targetType": "Image",
+      "accessibilityId": "559",
+      "problemType": "内容性图像未暴露可疑",
+      "ruleId": "R7-C",
+      "severity": "medium",
+      "rationale": "image 组件没有交互属性，也缺少 accessibilityText/accessibilityDescription，导致其无法形成独立无障碍焦点。若该图片承载了非装饰性语义，视障用户将无法感知该图像内容。"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,1,0,1,1",
+      "targetType": "Column",
+      "accessibilityId": "560",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "006",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,0,0,1,0",
+      "targetType": "Image",
+      "accessibilityId": "535",
+      "problemType": "内容性图像未暴露可疑",
+      "ruleId": "R7-C",
+      "severity": "medium",
+      "rationale": "image 组件没有交互属性，也缺少 accessibilityText/accessibilityDescription，导致其无法形成独立无障碍焦点。若该图片承载了非装饰性语义，视障用户将无法感知该图像内容。"
+    },
+    {
+      "issueId": "007",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,2,0,0,1",
+      "targetType": "Column",
+      "accessibilityId": "579",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "008",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,2,0,1,0",
+      "targetType": "Image",
+      "accessibilityId": "583",
+      "problemType": "内容性图像未暴露可疑",
+      "ruleId": "R7-C",
+      "severity": "medium",
+      "rationale": "image 组件没有交互属性，也缺少 accessibilityText/accessibilityDescription，导致其无法形成独立无障碍焦点。若该图片承载了非装饰性语义，视障用户将无法感知该图像内容。"
+    },
+    {
+      "issueId": "009",
+      "targetHierarchy": "ROOT48,0,1,0,1,0,0,0,0,0,0,1,2,0,1,1",
+      "targetType": "Column",
+      "accessibilityId": "584",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "pagePath": "pages/open/CreateDatabase",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT50,0,1,0",
+      "targetType": "Row",
+      "accessibilityId": "253",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT50,0,1,2",
+      "targetType": "Row",
+      "accessibilityId": "257",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT50,0,1,4",
+      "targetType": "Row",
+      "accessibilityId": "264",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

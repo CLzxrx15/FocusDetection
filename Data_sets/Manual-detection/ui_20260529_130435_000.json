@@ -1,0 +1,15 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT51,0,0,1,0,1,0,0",
+      "targetType": "Column",
+      "accessibilityId": "678",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "多个语义连续的text组件需要两两合并达到一个焦点。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT36,0,0,0,2,0,0",
+      "targetType": "BarItem",
+      "accessibilityId": "1336",
+      "problemType": "焦点缺失",
+      "ruleId": "R2",
+      "severity": "",
+      "rationale": "祖、父节点\"accessibilityGroup\": \"true\"截获了具有交互属性的组件，具有交互性组件不应进行无障碍屏蔽,不然视障用户无法感知到这个组件的存在，如果不想让交互组件交互，推荐组件单独使用.enabled(false)属性"
+    }
+  ]
+}

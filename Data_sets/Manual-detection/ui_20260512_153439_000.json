@@ -1,0 +1,15 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT44,0,0,0,0,0,1,0",
+      "targetType": "Image",
+      "accessibilityId": "707",
+      "problemType": "图文拆分交互可疑",
+      "ruleId": "R7-A",
+      "severity": "",
+      "rationale": "image本身可点击，自身却没有无障碍语义，如果图片语义和周围某个text组件的文本内容高度相关，应该把交互能力传递给合适的容器组件。"
+    }
+  ]
+}

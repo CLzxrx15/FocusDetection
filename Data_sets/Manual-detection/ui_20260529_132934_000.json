@@ -1,0 +1,45 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT51,0,0,1,0,1,0,0,0",
+      "targetType": "Column",
+      "accessibilityId": "799",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "语义连续的text组件需要合并达到一个焦点。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT51,0,0,1,0,1,0,0,1",
+      "targetType": "Column",
+      "accessibilityId": "806",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "语义连续的text组件需要合并达到一个焦点。"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT51,0,0,1,0,1,0,0,2",
+      "targetType": "Column",
+      "accessibilityId": "813",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "语义连续的text组件需要合并达到一个焦点。"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT51,0,0,1,0,1,0,0,3",
+      "targetType": "Column",
+      "accessibilityId": "820",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "语义连续的text组件需要合并达到一个焦点。"
+    }
+  ]
+}

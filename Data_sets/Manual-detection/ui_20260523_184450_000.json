@@ -1,0 +1,15 @@
+{
+  "pagePath": "pages/Index",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT43,0,0,0,0,0,0,0,0,1,1,0,2",
+      "targetType": "Image",
+      "accessibilityId": "132",
+      "problemType": "内容性图像未暴露可疑",
+      "ruleId": "R7-C",
+      "severity": "medium",
+      "rationale": "image 组件没有交互属性，也缺少 accessibilityText/accessibilityDescription，导致其无法形成独立无障碍焦点。若该图片承载了非装饰性语义，视障用户将无法感知该图像内容。"
+    }
+  ]
+}

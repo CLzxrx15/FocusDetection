@@ -1,0 +1,125 @@
+{
+  "pagePath": "pages/NavProvider/NavigationPage",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,0,0",
+      "targetType": "Stack",
+      "accessibilityId": "29",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,0,1",
+      "targetType": "Text",
+      "accessibilityId": "32",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,0,2",
+      "targetType": "Stack",
+      "accessibilityId": "33",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,0,3,0",
+      "targetType": "Stack",
+      "accessibilityId": "37",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,0",
+      "targetType": "Row",
+      "accessibilityId": "101",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "006",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,1",
+      "targetType": "Row",
+      "accessibilityId": "106",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "007",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,2",
+      "targetType": "Row",
+      "accessibilityId": "111",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "008",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,3",
+      "targetType": "Row",
+      "accessibilityId": "116",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "009",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,4",
+      "targetType": "Row",
+      "accessibilityId": "121",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "010",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,5",
+      "targetType": "Row",
+      "accessibilityId": "126",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "011",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,0,0,6",
+      "targetType": "Row",
+      "accessibilityId": "131",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "012",
+      "targetHierarchy": "ROOT50,0,0,0,0,1,0,0,0,1,1,2",
+      "targetType": "LoadingProgress",
+      "accessibilityId": "49",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    }
+  ]
+}

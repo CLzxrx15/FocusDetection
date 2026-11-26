@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-29T03:45:41.486Z",
+  "deviceId": "127.0.0.1:5555",
+  "sourceTreePath": "E:\\Project\\codex\\ccc\\uitree\\ui_20260529_114527_000.json",
+  "outputPath": "E:\\Project\\codex\\ccc\\accessibilityInfo\\ui_20260529_114527_000.json",
+  "hostWindowId": "50",
+  "hostWindowIdSource": "json",
+  "commands": {
+    "enableTestMode": "hdc -t 127.0.0.1:5555 shell param set persist.ace.testmode.enabled 1",
+    "inspector": "hdc -t 127.0.0.1:5555 shell \"hidumper -s WindowManagerService -a '-w 50 -inspector'\""
+  },
+  "rawTreeLineCount": 160,
+  "rawTreeText": "  |-> root childSize:1\n    | ID: 0\n    | compid: \n    | text: \n    | accessibilityText: \n    | accessibilityGroup: 0\n    | accessibilityLevel: auto\n    | accessibilityCustomRole: \n    | top: 0.000000\n    | left: 0.000000\n    | width: 1272.000000\n    | height: 2756.000000\n    | visible: 1\n    | clickable: 0\n    | longclickable: 0\n    | checkable: 0\n    | scrollable: 0\n    | checked: 0\n    | hint: \n    | childTree: -1\n    |-> Column childSize:2\n      | ID: 480\n      | compid: auto_key_9126d29126_00000527\n      | text: \n      | accessibilityText: \n      | accessibilityGroup: 0\n      | accessibilityLevel: auto\n      | accessibilityCustomRole: \n      | top: 0.000000\n      | left: 0.000000\n      | width: 1272.000000\n      | height: 2756.000000\n      | visible: 1\n      | clickable: 0\n      | longclickable: 0\n      | checkable: 0\n      | scrollable: 0\n      | checked: 0\n      | hint: \n      | childTree: -1\n      |-> Row childSize:2\n        | ID: 481\n        | compid: auto_key_9126d29126_00000528\n        | text: \n        | accessibilityText: \n        | accessibilityGroup: 0\n        | accessibilityLevel: auto\n        | accessibilityCustomRole: \n        | top: 131.000000\n        | left: 0.000000\n        | width: 1272.000000\n        | height: 189.000000\n        | visible: 1\n        | clickable: 0\n        | longclickable: 0\n        | checkable: 0\n        | scrollable: 0\n        | checked: 0\n        | hint: \n        | childTree: -1\n        |-> Image childSize:0\n            ID: 482\n            compid: auto_key_9126d29126_00000529\n            text: \n            accessibilityText: \n            accessibilityGroup: 0\n            accessibilityLevel: auto\n            accessibilityCustomRole: \n            top: 185.000000\n            left: 40.000000\n            width: 81.000000\n            height: 81.000000\n            visible: 1\n            clickable: 1\n            longclickable: 0\n            checkable: 0\n            scrollable: 0\n            checked: 0\n            hint: \n            childTree: -1\n        |-> Text childSize:0\n            ID: 483\n            compid: auto_key_9126d29126_00000530\n            text: 数据库设置\n            accessibilityText: \n            accessibilityGroup: 0\n            accessibilityLevel: auto\n            accessibilityCustomRole: \n            top: 186.000000\n            left: 161.000000\n            width: 338.000000\n            height: 79.000000\n            visible: 1\n            clickable: 0\n            longclickable: 0\n            checkable: 0\n            scrollable: 0\n            checked: 0\n            hint: \n            childTree: -1\n      |-> List childSize:1\n        | ID: 484\n        | compid: auto_key_9126d29126_00000531\n        | text: \n        | accessibilityText: \n        | accessibilityGroup: 0\n        | accessibilityLevel: auto\n        | accessibilityCustomRole: \n        | top: 320.000000\n        | left: 0.000000\n        | width: 1272.000000\n        | height: 2342.000000\n        | visible: 1\n        | clickable: 0\n        | longclickable: 0\n        | checkable: 0\n        | scrollable: 0\n        | checked: 0\n        | hint: \n        | childTree: -1\n        |-> ListItem childSize:1\n          | ID: 486\n          | compid: auto_key_9126d29126_00000573\n          | text: \n          | accessibilityText: \n          | accessibilityGroup: 0\n          | accessibilityLevel: auto\n          | accessibilityCustomRole: \n          | top: 320.000000\n          | left: 40.000000\n          | width: 1192.000000\n          | height: 170.000000\n          | visible: 1\n          | clickable: 0\n          | longclickable: 0\n          | checkable: 0\n          | scrollable: 0\n          | checked: 0\n          | hint: \n          | childTree: -1\n          |-> Text childSize:0\n              ID: 487\n              compid: auto_key_9126d29126_00000574\n              text: 数据库未打开\n              accessibilityText: \n              accessibilityGroup: 0\n              accessibilityLevel: auto\n              accessibilityCustomRole: \n              top: 387.000000\n              left: 40.000000\n              width: 1192.000000\n              height: 63.000000\n              visible: 1\n              clickable: 0\n              longclickable: 0\n              checkable: 0\n              scrollable: 0\n              checked: 0\n              hint: \n              childTree: -1",
+  "root": {
+    "type": "root",
+    "childSize": 1,
+    "properties": {
+      "ID": 0,
+      "compid": "",
+      "text": "",
+      "accessibilityText": "",
+      "accessibilityGroup": 0,
+      "accessibilityLevel": "auto",
+      "accessibilityCustomRole": "",
+      "top": 0,
+      "left": 0,
+      "width": 1272,
+      "height": 2756,
+      "visible": 1,
+      "clickable": 0,
+      "longclickable": 0,
+      "checkable": 0,
+      "scrollable": 0,
+      "checked": 0,
+      "hint": "",
+      "childTree": -1
+    },
+    "children": [
+      {
+        "type": "Column",
+        "childSize": 2,
+        "properties": {
+          "ID": 480,
+          "compid": "auto_key_9126d29126_00000527",
+          "text": "",
+          "accessibilityText": "",
+          "accessibilityGroup": 0,
+          "accessibilityLevel": "auto",
+          "accessibilityCustomRole": "",
+          "top": 0,
+          "left": 0,
+          "width": 1272,
+          "height": 2756,
+          "visible": 1,
+          "clickable": 0,
+          "longclickable": 0,
+          "checkable": 0,
+          "scrollable": 0,
+          "checked": 0,
+          "hint": "",
+          "childTree": -1
+        },
+        "children": [
+          {
+            "type": "Row",
+            "childSize": 2,
+            "properties": {
+              "ID": 481,
+              "compid": "auto_key_9126d29126_00000528",
+              "text": "",
+              "accessibilityText": "",
+              "accessibilityGroup": 0,
+              "accessibilityLevel": "auto",
+              "accessibilityCustomRole": "",
+              "top": 131,
+              "left": 0,
+              "width": 1272,
+              "height": 189,
+              "visible": 1,
+              "clickable": 0,
+              "longclickable": 0,
+              "checkable": 0,
+              "scrollable": 0,
+              "checked": 0,
+              "hint": "",
+              "childTree": -1
+            },
+            "children": [
+              {
+                "type": "Image",
+                "childSize": 0,
+                "properties": {
+                  "ID": 482,
+                  "compid": "auto_key_9126d29126_00000529",
+                  "text": "",
+                  "accessibilityText": "",
+                  "accessibilityGroup": 0,
+                  "accessibilityLevel": "auto",
+                  "accessibilityCustomRole": "",
+                  "top": 185,
+                  "left": 40,
+                  "width": 81,
+                  "height": 81,
+                  "visible": 1,
+                  "clickable": 1,
+                  "longclickable": 0,
+                  "checkable": 0,
+                  "scrollable": 0,
+                  "checked": 0,
+                  "hint": "",
+                  "childTree": -1
+                },
+                "children": [],
+                "sourceLine": 61
+              },
+              {
+                "type": "Text",
+                "childSize": 0,
+                "properties": {
+                  "ID": 483,
+                  "compid": "auto_key_9126d29126_00000530",
+                  "text": "数据库设置",
+                  "accessibilityText": "",
+                  "accessibilityGroup": 0,
+                  "accessibilityLevel": "auto",
+                  "accessibilityCustomRole": "",
+                  "top": 186,
+                  "left": 161,
+                  "width": 338,
+                  "height": 79,
+                  "visible": 1,
+                  "clickable": 0,
+                  "longclickable": 0,
+                  "checkable": 0,
+                  "scrollable": 0,
+                  "checked": 0,
+                  "hint": "",
+                  "childTree": -1
+                },
+                "children": [],
+                "sourceLine": 81
+              }
+            ],
+            "sourceLine": 41
+          },
+          {
+            "type": "List",
+            "childSize": 1,
+            "properties": {
+              "ID": 484,
+              "compid": "auto_key_9126d29126_00000531",
+              "text": "",
+              "accessibilityText": "",
+              "accessibilityGroup": 0,
+              "accessibilityLevel": "auto",
+              "accessibilityCustomRole": "",
+              "top": 320,
+              "left": 0,
+              "width": 1272,
+              "height": 2342,
+              "visible": 1,
+              "clickable": 0,
+              "longclickable": 0,
+              "checkable": 0,
+              "scrollable": 0,
+              "checked": 0,
+              "hint": "",
+              "childTree": -1
+            },
+            "children": [
+              {
+                "type": "ListItem",
+                "childSize": 1,
+                "properties": {
+                  "ID": 486,
+                  "compid": "auto_key_9126d29126_00000573",
+                  "text": "",
+                  "accessibilityText": "",
+                  "accessibilityGroup": 0,
+                  "accessibilityLevel": "auto",
+                  "accessibilityCustomRole": "",
+                  "top": 320,
+                  "left": 40,
+                  "width": 1192,
+                  "height": 170,
+                  "visible": 1,
+                  "clickable": 0,
+                  "longclickable": 0,
+                  "checkable": 0,
+                  "scrollable": 0,
+                  "checked": 0,
+                  "hint": "",
+                  "childTree": -1
+                },
+                "children": [
+                  {
+                    "type": "Text",
+                    "childSize": 0,
+                    "properties": {
+                      "ID": 487,
+                      "compid": "auto_key_9126d29126_00000574",
+                      "text": "数据库未打开",
+                      "accessibilityText": "",
+                      "accessibilityGroup": 0,
+                      "accessibilityLevel": "auto",
+                      "accessibilityCustomRole": "",
+                      "top": 387,
+                      "left": 40,
+                      "width": 1192,
+                      "height": 63,
+                      "visible": 1,
+                      "clickable": 0,
+                      "longclickable": 0,
+                      "checkable": 0,
+                      "scrollable": 0,
+                      "checked": 0,
+                      "hint": "",
+                      "childTree": -1
+                    },
+                    "children": [],
+                    "sourceLine": 141
+                  }
+                ],
+                "sourceLine": 121
+              }
+            ],
+            "sourceLine": 101
+          }
+        ],
+        "sourceLine": 21
+      }
+    ],
+    "sourceLine": 1
+  }
+}

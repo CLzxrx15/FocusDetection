@@ -1,0 +1,75 @@
+{
+  "pagePath": "views/Home/ArticleInfo",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT44,0,0,1,0,2,0",
+      "targetType": "Row",
+      "accessibilityId": "247",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT44,0,0,1,0,2,0,1",
+      "targetType": "Text",
+      "accessibilityId": "249",
+      "problemType": "装饰性文本误参与焦点",
+      "ruleId": "R5-C",
+      "severity": "medium",
+      "rationale": "如果在UI界面中不带来具体语义、没有点击交互功能，那么子组件就是装饰性元素。"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT44,0,0,1,0,2,0,3",
+      "targetType": "Text",
+      "accessibilityId": "251",
+      "problemType": "装饰性文本误参与焦点",
+      "ruleId": "R5-C",
+      "severity": "medium",
+      "rationale": "如果在UI界面中不带来具体语义、没有点击交互功能，那么子组件就是装饰性元素。"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT44,0,0,1,0,2,0,5",
+      "targetType": "Text",
+      "accessibilityId": "253",
+      "problemType": "装饰性文本误参与焦点",
+      "ruleId": "R5-C",
+      "severity": "low",
+      "rationale": "如果在UI界面中不带来具体语义、没有点击交互功能，那么子组件就是装饰性元素。"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT44,0,0,1,0,2,0,7",
+      "targetType": "Text",
+      "accessibilityId": "255",
+      "problemType": "装饰性文本误参与焦点",
+      "ruleId": "R5-C",
+      "severity": "medium",
+      "rationale": "如果在UI界面中不带来具体语义、没有点击交互功能，那么子组件就是装饰性元素。"
+    },
+    {
+      "issueId": "006",
+      "targetHierarchy": "ROOT44,0,0,1,0,2,0,9",
+      "targetType": "Text",
+      "accessibilityId": "258",
+      "problemType": "装饰性文本误参与焦点",
+      "ruleId": "R5-C",
+      "severity": "medium",
+      "rationale": "如果在UI界面中不带来具体语义、没有点击交互功能，那么子组件就是装饰性元素。"
+    },
+    {
+      "issueId": "009",
+      "targetHierarchy": "ROOT44,0,0,1,2,0,0,0",
+      "targetType": "rootWebArea",
+      "accessibilityId": "10995116277761",
+      "problemType": "文本聚合边界可疑",
+      "ruleId": "R5-B",
+      "severity": "medium",
+      "rationale": "如果多个相邻文本节点共同表达一个连续语义单元，而被拆分为多个独立焦点，则可能造成焦点冗余。"
+    }
+  ]
+}

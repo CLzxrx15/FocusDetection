@@ -1,0 +1,1204 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-19T07:15:55.200Z",
+  "startedAt": "2026-05-19T07:15:34.089Z",
+  "deviceId": "127.0.0.1:5555",
+  "outputPath": "E:\\Project\\codex\\ccc\\focusByHdc\\ui_20260519_151532_000.json",
+  "commands": {
+    "hilog": "hdc -t 127.0.0.1:5555 shell hilog -T AceAccessibility",
+    "fling": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000"
+  },
+  "eventMeanings": {
+    "32768": "focusGained",
+    "65536": "focusLost"
+  },
+  "maxFlings": 150,
+  "eventTimeoutMs": 3000,
+  "eventIdleMs": 500,
+  "capturedTreeAccessibilityIdCount": 105,
+  "outsideTreeStopEnabled": true,
+  "repeatedPromptTimeoutMs": 5000,
+  "repeatedPromptCount": 1,
+  "repeatedContinueCount": 0,
+  "outsideTreePromptCount": 0,
+  "outsideTreeContinueCount": 0,
+  "flingCount": 14,
+  "stopReason": "repeated_accessibility_id",
+  "stopConditionMet": true,
+  "startAccessibilityId": "29",
+  "repeatedAccessibilityId": "29",
+  "repeatedFirstRecordIndex": 1,
+  "repeatedAtRecordIndex": 26,
+  "repeatedFocuses": [
+    {
+      "accessibilityId": "29",
+      "firstRecordIndex": 1,
+      "recordIndex": 26,
+      "flingIndex": 14,
+      "promptTimeoutMs": 5000,
+      "promptedAt": "2026-05-19T07:15:50.185Z",
+      "decision": "stop",
+      "answer": "",
+      "timedOut": true,
+      "defaulted": true,
+      "answeredAt": "2026-05-19T07:15:55.187Z"
+    }
+  ],
+  "outsideTreeAccessibilityId": null,
+  "outsideTreeAtRecordIndex": null,
+  "outsideTreeAtFlingIndex": null,
+  "outsideTreeFocuses": [],
+  "accessibilityIdSequence": [
+    "29",
+    "31",
+    "37",
+    "43",
+    "49",
+    "55",
+    "231",
+    "75",
+    "76",
+    "80",
+    "83",
+    "88",
+    "92",
+    "29"
+  ],
+  "orderedAccessibilityIds": [
+    {
+      "order": 1,
+      "source": "first_focus_lost",
+      "flingIndex": 1,
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "29",
+      "rawLineIndex": 3
+    },
+    {
+      "order": 2,
+      "source": "focus_gained",
+      "flingIndex": 1,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "31",
+      "rawLineIndex": 4
+    },
+    {
+      "order": 3,
+      "source": "focus_gained",
+      "flingIndex": 2,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "37",
+      "rawLineIndex": 6
+    },
+    {
+      "order": 4,
+      "source": "focus_gained",
+      "flingIndex": 3,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "43",
+      "rawLineIndex": 8
+    },
+    {
+      "order": 5,
+      "source": "focus_gained",
+      "flingIndex": 4,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "49",
+      "rawLineIndex": 10
+    },
+    {
+      "order": 6,
+      "source": "focus_gained",
+      "flingIndex": 5,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "55",
+      "rawLineIndex": 12
+    },
+    {
+      "order": 7,
+      "source": "focus_gained",
+      "flingIndex": 7,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "231",
+      "rawLineIndex": 14
+    },
+    {
+      "order": 8,
+      "source": "focus_gained",
+      "flingIndex": 8,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "75",
+      "rawLineIndex": 16
+    },
+    {
+      "order": 9,
+      "source": "focus_gained",
+      "flingIndex": 9,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "76",
+      "rawLineIndex": 18
+    },
+    {
+      "order": 10,
+      "source": "focus_gained",
+      "flingIndex": 10,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "80",
+      "rawLineIndex": 20
+    },
+    {
+      "order": 11,
+      "source": "focus_gained",
+      "flingIndex": 11,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "83",
+      "rawLineIndex": 22
+    },
+    {
+      "order": 12,
+      "source": "focus_gained",
+      "flingIndex": 12,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "88",
+      "rawLineIndex": 24
+    },
+    {
+      "order": 13,
+      "source": "focus_gained",
+      "flingIndex": 13,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "92",
+      "rawLineIndex": 26
+    },
+    {
+      "order": 14,
+      "source": "focus_gained",
+      "flingIndex": 14,
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "29",
+      "rawLineIndex": 28
+    }
+  ],
+  "events": [
+    {
+      "recordIndex": 1,
+      "flingIndex": 1,
+      "hilogEventIndex": 3,
+      "rawLineIndex": 3,
+      "receivedAt": "2026-05-19T07:15:35.151Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "29",
+      "rawLine": "05-19 15:15:35.161  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:29"
+    },
+    {
+      "recordIndex": 2,
+      "flingIndex": 1,
+      "hilogEventIndex": 4,
+      "rawLineIndex": 4,
+      "receivedAt": "2026-05-19T07:15:35.153Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "31",
+      "rawLine": "05-19 15:15:35.163  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:31"
+    },
+    {
+      "recordIndex": 3,
+      "flingIndex": 2,
+      "hilogEventIndex": 5,
+      "rawLineIndex": 5,
+      "receivedAt": "2026-05-19T07:15:36.075Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "31",
+      "rawLine": "05-19 15:15:36.085  4420  9627 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:31"
+    },
+    {
+      "recordIndex": 4,
+      "flingIndex": 2,
+      "hilogEventIndex": 6,
+      "rawLineIndex": 6,
+      "receivedAt": "2026-05-19T07:15:36.076Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "37",
+      "rawLine": "05-19 15:15:36.087  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:37"
+    },
+    {
+      "recordIndex": 5,
+      "flingIndex": 3,
+      "hilogEventIndex": 7,
+      "rawLineIndex": 7,
+      "receivedAt": "2026-05-19T07:15:36.925Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "37",
+      "rawLine": "05-19 15:15:36.937  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:37"
+    },
+    {
+      "recordIndex": 6,
+      "flingIndex": 3,
+      "hilogEventIndex": 8,
+      "rawLineIndex": 8,
+      "receivedAt": "2026-05-19T07:15:36.927Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "43",
+      "rawLine": "05-19 15:15:36.939  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:43"
+    },
+    {
+      "recordIndex": 7,
+      "flingIndex": 4,
+      "hilogEventIndex": 9,
+      "rawLineIndex": 9,
+      "receivedAt": "2026-05-19T07:15:37.879Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "43",
+      "rawLine": "05-19 15:15:37.891  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:43"
+    },
+    {
+      "recordIndex": 8,
+      "flingIndex": 4,
+      "hilogEventIndex": 10,
+      "rawLineIndex": 10,
+      "receivedAt": "2026-05-19T07:15:37.882Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "49",
+      "rawLine": "05-19 15:15:37.892  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:49"
+    },
+    {
+      "recordIndex": 9,
+      "flingIndex": 5,
+      "hilogEventIndex": 11,
+      "rawLineIndex": 11,
+      "receivedAt": "2026-05-19T07:15:38.800Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "49",
+      "rawLine": "05-19 15:15:38.811  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:49"
+    },
+    {
+      "recordIndex": 10,
+      "flingIndex": 5,
+      "hilogEventIndex": 12,
+      "rawLineIndex": 12,
+      "receivedAt": "2026-05-19T07:15:38.800Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "55",
+      "rawLine": "05-19 15:15:38.812  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:55"
+    },
+    {
+      "recordIndex": 11,
+      "flingIndex": 7,
+      "hilogEventIndex": 13,
+      "rawLineIndex": 13,
+      "receivedAt": "2026-05-19T07:15:43.136Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "55",
+      "rawLine": "05-19 15:15:43.147  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:55"
+    },
+    {
+      "recordIndex": 12,
+      "flingIndex": 7,
+      "hilogEventIndex": 14,
+      "rawLineIndex": 14,
+      "receivedAt": "2026-05-19T07:15:43.141Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "231",
+      "rawLine": "05-19 15:15:43.151  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Column event:32768 accessibilityId:231"
+    },
+    {
+      "recordIndex": 13,
+      "flingIndex": 8,
+      "hilogEventIndex": 15,
+      "rawLineIndex": 15,
+      "receivedAt": "2026-05-19T07:15:44.072Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "231",
+      "rawLine": "05-19 15:15:44.082  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Column event:65536 accessibilityId:231"
+    },
+    {
+      "recordIndex": 14,
+      "flingIndex": 8,
+      "hilogEventIndex": 16,
+      "rawLineIndex": 16,
+      "receivedAt": "2026-05-19T07:15:44.074Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "75",
+      "rawLine": "05-19 15:15:44.086  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:75"
+    },
+    {
+      "recordIndex": 15,
+      "flingIndex": 9,
+      "hilogEventIndex": 17,
+      "rawLineIndex": 17,
+      "receivedAt": "2026-05-19T07:15:45.023Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "75",
+      "rawLine": "05-19 15:15:45.033  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:75"
+    },
+    {
+      "recordIndex": 16,
+      "flingIndex": 9,
+      "hilogEventIndex": 18,
+      "rawLineIndex": 18,
+      "receivedAt": "2026-05-19T07:15:45.024Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "76",
+      "rawLine": "05-19 15:15:45.036  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:76"
+    },
+    {
+      "recordIndex": 17,
+      "flingIndex": 10,
+      "hilogEventIndex": 19,
+      "rawLineIndex": 19,
+      "receivedAt": "2026-05-19T07:15:45.950Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "76",
+      "rawLine": "05-19 15:15:45.962  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:76"
+    },
+    {
+      "recordIndex": 18,
+      "flingIndex": 10,
+      "hilogEventIndex": 20,
+      "rawLineIndex": 20,
+      "receivedAt": "2026-05-19T07:15:45.953Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "80",
+      "rawLine": "05-19 15:15:45.964  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:80"
+    },
+    {
+      "recordIndex": 19,
+      "flingIndex": 11,
+      "hilogEventIndex": 21,
+      "rawLineIndex": 21,
+      "receivedAt": "2026-05-19T07:15:46.883Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "80",
+      "rawLine": "05-19 15:15:46.895  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:80"
+    },
+    {
+      "recordIndex": 20,
+      "flingIndex": 11,
+      "hilogEventIndex": 22,
+      "rawLineIndex": 22,
+      "receivedAt": "2026-05-19T07:15:46.886Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "83",
+      "rawLine": "05-19 15:15:46.897  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:SearchField event:32768 accessibilityId:83"
+    },
+    {
+      "recordIndex": 21,
+      "flingIndex": 12,
+      "hilogEventIndex": 23,
+      "rawLineIndex": 23,
+      "receivedAt": "2026-05-19T07:15:47.784Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "83",
+      "rawLine": "05-19 15:15:47.794  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:SearchField event:65536 accessibilityId:83"
+    },
+    {
+      "recordIndex": 22,
+      "flingIndex": 12,
+      "hilogEventIndex": 24,
+      "rawLineIndex": 24,
+      "receivedAt": "2026-05-19T07:15:47.786Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "88",
+      "rawLine": "05-19 15:15:47.797  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:88"
+    },
+    {
+      "recordIndex": 23,
+      "flingIndex": 13,
+      "hilogEventIndex": 25,
+      "rawLineIndex": 25,
+      "receivedAt": "2026-05-19T07:15:48.698Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "88",
+      "rawLine": "05-19 15:15:48.709  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:88"
+    },
+    {
+      "recordIndex": 24,
+      "flingIndex": 13,
+      "hilogEventIndex": 26,
+      "rawLineIndex": 26,
+      "receivedAt": "2026-05-19T07:15:48.700Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "92",
+      "rawLine": "05-19 15:15:48.712  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:92"
+    },
+    {
+      "recordIndex": 25,
+      "flingIndex": 14,
+      "hilogEventIndex": 27,
+      "rawLineIndex": 27,
+      "receivedAt": "2026-05-19T07:15:49.611Z",
+      "event": 65536,
+      "eventName": "focusLost",
+      "accessibilityId": "92",
+      "rawLine": "05-19 15:15:49.622  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:92"
+    },
+    {
+      "recordIndex": 26,
+      "flingIndex": 14,
+      "hilogEventIndex": 28,
+      "rawLineIndex": 28,
+      "receivedAt": "2026-05-19T07:15:49.612Z",
+      "event": 32768,
+      "eventName": "focusGained",
+      "accessibilityId": "29",
+      "rawLine": "05-19 15:15:49.623  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:29"
+    }
+  ],
+  "flings": [
+    {
+      "flingIndex": 1,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:34.795Z",
+      "endedAt": "2026-05-19T07:15:35.723Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "29",
+      "gainedAccessibilityId": "31",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        3,
+        4
+      ],
+      "events": [
+        {
+          "recordIndex": 1,
+          "flingIndex": 1,
+          "hilogEventIndex": 3,
+          "rawLineIndex": 3,
+          "receivedAt": "2026-05-19T07:15:35.151Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "29",
+          "rawLine": "05-19 15:15:35.161  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:29"
+        },
+        {
+          "recordIndex": 2,
+          "flingIndex": 1,
+          "hilogEventIndex": 4,
+          "rawLineIndex": 4,
+          "receivedAt": "2026-05-19T07:15:35.153Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "31",
+          "rawLine": "05-19 15:15:35.163  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:31"
+        }
+      ]
+    },
+    {
+      "flingIndex": 2,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:35.723Z",
+      "endedAt": "2026-05-19T07:15:36.588Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "31",
+      "gainedAccessibilityId": "37",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        5,
+        6
+      ],
+      "events": [
+        {
+          "recordIndex": 3,
+          "flingIndex": 2,
+          "hilogEventIndex": 5,
+          "rawLineIndex": 5,
+          "receivedAt": "2026-05-19T07:15:36.075Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "31",
+          "rawLine": "05-19 15:15:36.085  4420  9627 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:31"
+        },
+        {
+          "recordIndex": 4,
+          "flingIndex": 2,
+          "hilogEventIndex": 6,
+          "rawLineIndex": 6,
+          "receivedAt": "2026-05-19T07:15:36.076Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "37",
+          "rawLine": "05-19 15:15:36.087  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:37"
+        }
+      ]
+    },
+    {
+      "flingIndex": 3,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:36.588Z",
+      "endedAt": "2026-05-19T07:15:37.501Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "37",
+      "gainedAccessibilityId": "43",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        7,
+        8
+      ],
+      "events": [
+        {
+          "recordIndex": 5,
+          "flingIndex": 3,
+          "hilogEventIndex": 7,
+          "rawLineIndex": 7,
+          "receivedAt": "2026-05-19T07:15:36.925Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "37",
+          "rawLine": "05-19 15:15:36.937  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:37"
+        },
+        {
+          "recordIndex": 6,
+          "flingIndex": 3,
+          "hilogEventIndex": 8,
+          "rawLineIndex": 8,
+          "receivedAt": "2026-05-19T07:15:36.927Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "43",
+          "rawLine": "05-19 15:15:36.939  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:43"
+        }
+      ]
+    },
+    {
+      "flingIndex": 4,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:37.501Z",
+      "endedAt": "2026-05-19T07:15:38.439Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "43",
+      "gainedAccessibilityId": "49",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        9,
+        10
+      ],
+      "events": [
+        {
+          "recordIndex": 7,
+          "flingIndex": 4,
+          "hilogEventIndex": 9,
+          "rawLineIndex": 9,
+          "receivedAt": "2026-05-19T07:15:37.879Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "43",
+          "rawLine": "05-19 15:15:37.891  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:43"
+        },
+        {
+          "recordIndex": 8,
+          "flingIndex": 4,
+          "hilogEventIndex": 10,
+          "rawLineIndex": 10,
+          "receivedAt": "2026-05-19T07:15:37.882Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "49",
+          "rawLine": "05-19 15:15:37.892  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:49"
+        }
+      ]
+    },
+    {
+      "flingIndex": 5,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:38.439Z",
+      "endedAt": "2026-05-19T07:15:39.365Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "49",
+      "gainedAccessibilityId": "55",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        11,
+        12
+      ],
+      "events": [
+        {
+          "recordIndex": 9,
+          "flingIndex": 5,
+          "hilogEventIndex": 11,
+          "rawLineIndex": 11,
+          "receivedAt": "2026-05-19T07:15:38.800Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "49",
+          "rawLine": "05-19 15:15:38.811  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:49"
+        },
+        {
+          "recordIndex": 10,
+          "flingIndex": 5,
+          "hilogEventIndex": 12,
+          "rawLineIndex": 12,
+          "receivedAt": "2026-05-19T07:15:38.800Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "55",
+          "rawLine": "05-19 15:15:38.812  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:55"
+        }
+      ]
+    },
+    {
+      "flingIndex": 6,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:39.366Z",
+      "endedAt": "2026-05-19T07:15:42.786Z",
+      "eventWaitSatisfied": false,
+      "lostAccessibilityId": null,
+      "gainedAccessibilityId": null,
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 0,
+      "gainedAccessibilityIdInCapturedTree": null,
+      "eventCount": 0,
+      "rawLineIndexes": [],
+      "events": []
+    },
+    {
+      "flingIndex": 7,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:42.786Z",
+      "endedAt": "2026-05-19T07:15:43.708Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "55",
+      "gainedAccessibilityId": "231",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        13,
+        14
+      ],
+      "events": [
+        {
+          "recordIndex": 11,
+          "flingIndex": 7,
+          "hilogEventIndex": 13,
+          "rawLineIndex": 13,
+          "receivedAt": "2026-05-19T07:15:43.136Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "55",
+          "rawLine": "05-19 15:15:43.147  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:55"
+        },
+        {
+          "recordIndex": 12,
+          "flingIndex": 7,
+          "hilogEventIndex": 14,
+          "rawLineIndex": 14,
+          "receivedAt": "2026-05-19T07:15:43.141Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "231",
+          "rawLine": "05-19 15:15:43.151  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Column event:32768 accessibilityId:231"
+        }
+      ]
+    },
+    {
+      "flingIndex": 8,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:43.708Z",
+      "endedAt": "2026-05-19T07:15:44.681Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "231",
+      "gainedAccessibilityId": "75",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        15,
+        16
+      ],
+      "events": [
+        {
+          "recordIndex": 13,
+          "flingIndex": 8,
+          "hilogEventIndex": 15,
+          "rawLineIndex": 15,
+          "receivedAt": "2026-05-19T07:15:44.072Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "231",
+          "rawLine": "05-19 15:15:44.082  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Column event:65536 accessibilityId:231"
+        },
+        {
+          "recordIndex": 14,
+          "flingIndex": 8,
+          "hilogEventIndex": 16,
+          "rawLineIndex": 16,
+          "receivedAt": "2026-05-19T07:15:44.074Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "75",
+          "rawLine": "05-19 15:15:44.086  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:75"
+        }
+      ]
+    },
+    {
+      "flingIndex": 9,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:44.682Z",
+      "endedAt": "2026-05-19T07:15:45.592Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "75",
+      "gainedAccessibilityId": "76",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        17,
+        18
+      ],
+      "events": [
+        {
+          "recordIndex": 15,
+          "flingIndex": 9,
+          "hilogEventIndex": 17,
+          "rawLineIndex": 17,
+          "receivedAt": "2026-05-19T07:15:45.023Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "75",
+          "rawLine": "05-19 15:15:45.033  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:75"
+        },
+        {
+          "recordIndex": 16,
+          "flingIndex": 9,
+          "hilogEventIndex": 18,
+          "rawLineIndex": 18,
+          "receivedAt": "2026-05-19T07:15:45.024Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "76",
+          "rawLine": "05-19 15:15:45.036  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:76"
+        }
+      ]
+    },
+    {
+      "flingIndex": 10,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:45.593Z",
+      "endedAt": "2026-05-19T07:15:46.519Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "76",
+      "gainedAccessibilityId": "80",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        19,
+        20
+      ],
+      "events": [
+        {
+          "recordIndex": 17,
+          "flingIndex": 10,
+          "hilogEventIndex": 19,
+          "rawLineIndex": 19,
+          "receivedAt": "2026-05-19T07:15:45.950Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "76",
+          "rawLine": "05-19 15:15:45.962  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:76"
+        },
+        {
+          "recordIndex": 18,
+          "flingIndex": 10,
+          "hilogEventIndex": 20,
+          "rawLineIndex": 20,
+          "receivedAt": "2026-05-19T07:15:45.953Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "80",
+          "rawLine": "05-19 15:15:45.964  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:80"
+        }
+      ]
+    },
+    {
+      "flingIndex": 11,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:46.519Z",
+      "endedAt": "2026-05-19T07:15:47.446Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "80",
+      "gainedAccessibilityId": "83",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        21,
+        22
+      ],
+      "events": [
+        {
+          "recordIndex": 19,
+          "flingIndex": 11,
+          "hilogEventIndex": 21,
+          "rawLineIndex": 21,
+          "receivedAt": "2026-05-19T07:15:46.883Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "80",
+          "rawLine": "05-19 15:15:46.895  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:80"
+        },
+        {
+          "recordIndex": 20,
+          "flingIndex": 11,
+          "hilogEventIndex": 22,
+          "rawLineIndex": 22,
+          "receivedAt": "2026-05-19T07:15:46.886Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "83",
+          "rawLine": "05-19 15:15:46.897  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:SearchField event:32768 accessibilityId:83"
+        }
+      ]
+    },
+    {
+      "flingIndex": 12,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:47.446Z",
+      "endedAt": "2026-05-19T07:15:48.346Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "83",
+      "gainedAccessibilityId": "88",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        23,
+        24
+      ],
+      "events": [
+        {
+          "recordIndex": 21,
+          "flingIndex": 12,
+          "hilogEventIndex": 23,
+          "rawLineIndex": 23,
+          "receivedAt": "2026-05-19T07:15:47.784Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "83",
+          "rawLine": "05-19 15:15:47.794  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:SearchField event:65536 accessibilityId:83"
+        },
+        {
+          "recordIndex": 22,
+          "flingIndex": 12,
+          "hilogEventIndex": 24,
+          "rawLineIndex": 24,
+          "receivedAt": "2026-05-19T07:15:47.786Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "88",
+          "rawLine": "05-19 15:15:47.797  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:88"
+        }
+      ]
+    },
+    {
+      "flingIndex": 13,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:48.346Z",
+      "endedAt": "2026-05-19T07:15:49.271Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "88",
+      "gainedAccessibilityId": "92",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        25,
+        26
+      ],
+      "events": [
+        {
+          "recordIndex": 23,
+          "flingIndex": 13,
+          "hilogEventIndex": 25,
+          "rawLineIndex": 25,
+          "receivedAt": "2026-05-19T07:15:48.698Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "88",
+          "rawLine": "05-19 15:15:48.709  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:88"
+        },
+        {
+          "recordIndex": 24,
+          "flingIndex": 13,
+          "hilogEventIndex": 26,
+          "rawLineIndex": 26,
+          "receivedAt": "2026-05-19T07:15:48.700Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "92",
+          "rawLine": "05-19 15:15:48.712  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:92"
+        }
+      ]
+    },
+    {
+      "flingIndex": 14,
+      "command": "hdc -t 127.0.0.1:5555 shell uitest uiInput fling 250 1200 950 1200 5000",
+      "startedAt": "2026-05-19T07:15:49.271Z",
+      "endedAt": "2026-05-19T07:15:50.184Z",
+      "eventWaitSatisfied": true,
+      "lostAccessibilityId": "92",
+      "gainedAccessibilityId": "29",
+      "gainedEventSelection": "last_focus_gained_event",
+      "gainedEventCount": 1,
+      "gainedAccessibilityIdInCapturedTree": true,
+      "eventCount": 2,
+      "rawLineIndexes": [
+        27,
+        28
+      ],
+      "events": [
+        {
+          "recordIndex": 25,
+          "flingIndex": 14,
+          "hilogEventIndex": 27,
+          "rawLineIndex": 27,
+          "receivedAt": "2026-05-19T07:15:49.611Z",
+          "event": 65536,
+          "eventName": "focusLost",
+          "accessibilityId": "92",
+          "rawLine": "05-19 15:15:49.622  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:92"
+        },
+        {
+          "recordIndex": 26,
+          "flingIndex": 14,
+          "hilogEventIndex": 28,
+          "rawLineIndex": 28,
+          "receivedAt": "2026-05-19T07:15:49.612Z",
+          "event": 32768,
+          "eventName": "focusGained",
+          "accessibilityId": "29",
+          "rawLine": "05-19 15:15:49.623  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:29"
+        }
+      ]
+    }
+  ],
+  "rawHilogLines": [
+    {
+      "rawLineIndex": 1,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:34.142Z",
+      "line": "05-19 15:15:05.549  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:92"
+    },
+    {
+      "rawLineIndex": 2,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:34.142Z",
+      "line": "05-19 15:15:05.550  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:29"
+    },
+    {
+      "rawLineIndex": 3,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:35.151Z",
+      "line": "05-19 15:15:35.161  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:29"
+    },
+    {
+      "rawLineIndex": 4,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:35.153Z",
+      "line": "05-19 15:15:35.163  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:31"
+    },
+    {
+      "rawLineIndex": 5,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:36.075Z",
+      "line": "05-19 15:15:36.085  4420  9627 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:31"
+    },
+    {
+      "rawLineIndex": 6,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:36.076Z",
+      "line": "05-19 15:15:36.087  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:37"
+    },
+    {
+      "rawLineIndex": 7,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:36.925Z",
+      "line": "05-19 15:15:36.937  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:37"
+    },
+    {
+      "rawLineIndex": 8,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:36.927Z",
+      "line": "05-19 15:15:36.939  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:43"
+    },
+    {
+      "rawLineIndex": 9,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:37.879Z",
+      "line": "05-19 15:15:37.891  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:43"
+    },
+    {
+      "rawLineIndex": 10,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:37.882Z",
+      "line": "05-19 15:15:37.892  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:49"
+    },
+    {
+      "rawLineIndex": 11,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:38.800Z",
+      "line": "05-19 15:15:38.811  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:49"
+    },
+    {
+      "rawLineIndex": 12,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:38.800Z",
+      "line": "05-19 15:15:38.812  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:55"
+    },
+    {
+      "rawLineIndex": 13,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:43.136Z",
+      "line": "05-19 15:15:43.147  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:55"
+    },
+    {
+      "rawLineIndex": 14,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:43.141Z",
+      "line": "05-19 15:15:43.151  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Column event:32768 accessibilityId:231"
+    },
+    {
+      "rawLineIndex": 15,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:44.072Z",
+      "line": "05-19 15:15:44.082  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Column event:65536 accessibilityId:231"
+    },
+    {
+      "rawLineIndex": 16,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:44.074Z",
+      "line": "05-19 15:15:44.086  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:75"
+    },
+    {
+      "rawLineIndex": 17,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:45.023Z",
+      "line": "05-19 15:15:45.033  4420  9626 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:75"
+    },
+    {
+      "rawLineIndex": 18,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:45.024Z",
+      "line": "05-19 15:15:45.036  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:76"
+    },
+    {
+      "rawLineIndex": 19,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:45.950Z",
+      "line": "05-19 15:15:45.962  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:65536 accessibilityId:76"
+    },
+    {
+      "rawLineIndex": 20,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:45.953Z",
+      "line": "05-19 15:15:45.964  4420  9623 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:80"
+    },
+    {
+      "rawLineIndex": 21,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:46.883Z",
+      "line": "05-19 15:15:46.895  4420  9629 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:80"
+    },
+    {
+      "rawLineIndex": 22,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:46.886Z",
+      "line": "05-19 15:15:46.897  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:SearchField event:32768 accessibilityId:83"
+    },
+    {
+      "rawLineIndex": 23,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:47.784Z",
+      "line": "05-19 15:15:47.794  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:SearchField event:65536 accessibilityId:83"
+    },
+    {
+      "rawLineIndex": 24,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:47.786Z",
+      "line": "05-19 15:15:47.797  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:88"
+    },
+    {
+      "rawLineIndex": 25,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:48.698Z",
+      "line": "05-19 15:15:48.709  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:88"
+    },
+    {
+      "rawLineIndex": 26,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:48.700Z",
+      "line": "05-19 15:15:48.712  4420  9625 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:32768 accessibilityId:92"
+    },
+    {
+      "rawLineIndex": 27,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:49.611Z",
+      "line": "05-19 15:15:49.622  4420  9624 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Button event:65536 accessibilityId:92"
+    },
+    {
+      "rawLineIndex": 28,
+      "stream": "stdout",
+      "receivedAt": "2026-05-19T07:15:49.612Z",
+      "line": "05-19 15:15:49.623  4420  9630 I C03924/AceAccessibility: [(100000:100000:scope)] send accessibility componentType:Text event:32768 accessibilityId:29"
+    }
+  ],
+  "error": null
+}

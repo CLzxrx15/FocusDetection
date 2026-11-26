@@ -1,0 +1,75 @@
+{
+  "pagePath": "pages/PrivacyInfo",
+  "annotations": [
+    {
+      "issueId": "001",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,0",
+      "targetType": "Column",
+      "accessibilityId": "231",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "002",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,2,0,0",
+      "targetType": "Text",
+      "accessibilityId": "75",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "003",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,2,0,1",
+      "targetType": "Text",
+      "accessibilityId": "76",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "004",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,3,0,0",
+      "targetType": "Button",
+      "accessibilityId": "80",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "005",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,3,0,1,0",
+      "targetType": "SearchField",
+      "accessibilityId": "83",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "006",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,3,0,1,4",
+      "targetType": "Button",
+      "accessibilityId": "88",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    },
+    {
+      "issueId": "007",
+      "targetHierarchy": "ROOT44,0,1,0,1,0,0,3,0,2",
+      "targetType": "Button",
+      "accessibilityId": "92",
+      "problemType": "焦点穿透",
+      "ruleId": "R4-B",
+      "severity": "",
+      "rationale": "页面弹出操作弹窗 / 浮层后，底层的主页面组件仍处于可聚焦状态，屏幕阅读器会在弹窗组件和底层组件之间随机切换焦点，导致交互逻辑混乱"
+    }
+  ]
+}
