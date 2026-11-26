@@ -15,12 +15,12 @@ This README provides an overview of the package and explains how to prepare the 
 
 ## Reproducing the Results
 
-1. **Read the detailed instructions.** Consult the [dataset README](Data_sets/README_EN.md) to understand the supplied data and the [tool README](FocusDetection/README_EN.md) to set up the required environment.
+1. **Read the detailed instructions.** Consult the [dataset README](Data_sets/README.md) to understand the supplied data and the [tool README](FocusDetection/README.md) to set up the required environment.
 
 2. **Copy the dataset into the tool directory.** Copy the data files and subdirectories inside `Data_sets/` directly into `FocusDetection/`. Preserve their relative paths and merge directories with matching names. Each item at `Data_sets/<relative-path>` should be available at `FocusDetection/<relative-path>` after copying.
 
-   Both directories contain a file named `README_EN.md`. **Exclude the dataset's top-level `README_EN.md` when copying**, so the tool's own README remains in place. Keep this overview README in `FocusDetection_Source/`.
+   Both directories contain a file named `README.md`. **Exclude the dataset's top-level `README.md` when copying**, so the tool's own README remains in place. Keep this overview README in `FocusDetection_Source/`.
 
 3. **Use the tool directory as the working directory.** Open a terminal in `FocusDetection_Source/FocusDetection/`. Run the commands shown in the tool README from this directory, using the relative paths documented there.
 
-4. **Run the relevant workflow.** Follow the commands in the [tool README](FocusDetection/README_EN.md) for the detection or experiment workflow you wish to reproduce using the supplied data. Configure any required source-code paths, device connections, or model API credentials as described for that workflow. Refer to the same README for output locations and result interpretation.
+4. **Run the relevant workflow.** Follow the commands in the [tool README](FocusDetection/README.md) for the detection or experiment workflow you wish to reproduce using the supplied data. Configure any required source-code paths, device connections, or model API credentials as described for that workflow. Refer to the same README for output locations and result interpretation.
