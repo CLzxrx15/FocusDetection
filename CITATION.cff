@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use FocusDetection, its evaluation data, or the expert annotations, please cite the accompanying manuscript and identify the commit or release you used."
+type: software
+title: "FocusDetection"
+repository-code: "https://github.com/CLzxrx15/FocusDetection"
+authors:
+  - family-names: Zhao
+    given-names: Jian
+    affiliation: "Changchun University"
+  - family-names: Chen
+    given-names: Zhirui
+    affiliation: "Changchun University"
+  - family-names: Liu
+    given-names: Mingliang
+    affiliation: "Changchun University"
+  - family-names: Kuang
+    given-names: Zhejun
+    affiliation: "Changchun University"
+  - family-names: Liu
+    given-names: Huaxiao
+    affiliation: "Jilin University"
+preferred-citation:
+  type: unpublished
+  title: "FocusDetection: Runtime Detection of Screen-Reader Focus-Structure Issues in HarmonyOS Apps with Rules and Multimodal Review"
+  authors:
+    - family-names: Zhao
+      given-names: Jian
+    - family-names: Chen
+      given-names: Zhirui
+    - family-names: Liu
+      given-names: Mingliang
+    - family-names: Kuang
+      given-names: Zhejun
+    - family-names: Liu
+      given-names: Huaxiao
+  notes: "Unpublished manuscript."
+  url: "https://github.com/CLzxrx15/FocusDetection"

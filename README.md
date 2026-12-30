@@ -1,26 +1,41 @@
-# FocusDetection: Dataset and Source Code
+# FocusDetection
 
-This package contains the dataset and tool implementation for **FocusDetection**, which detects screen-reader focus-structure issues in HarmonyOS applications through collaboration between platform-aware rules and a multimodal large language model (MLLM).
+FocusDetection checks how screen readers move through HarmonyOS apps built with ArkUI.
+It can flag controls that a screen reader skips, redundant focus stops, and related text
+split across several stops. The tool maps observed focus stops to the ArkUI component
+tree, applies platform-specific rules, and sends cases that need contextual judgment
+to a multimodal language model for review.
 
-This README provides an overview of the package and explains how to prepare the supplied data for reproduction.
+## Study and citation
 
-## Package Contents
+This repository contains the code and evaluation data for the following manuscript.
 
-| Location                                             | Contents                                                                                |
-| ---------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| `Data_sets/`                                         | Dataset files used with the detection and experiment tools.                             |
-| [Data_sets/README.md](Data_sets/README.md)           | Dataset-specific documentation and usage information.                                   |
-| `FocusDetection/`                                    | Detection tool implementation and supporting scripts.                                   |
-| [FocusDetection/README.md](FocusDetection/README.md) | Environment requirements, tool usage, input and output formats, and execution examples. |
+> **FocusDetection: Runtime Detection of Screen-Reader Focus-Structure Issues in HarmonyOS Apps with Rules and Multimodal Review**  
+> Jian Zhao, Zhirui Chen, Mingliang Liu, Zhejun Kuang, and Huaxiao Liu. *Unpublished manuscript.*
 
-## Reproducing the Results
+If you use the tool, dataset, or expert annotations in your research, please cite the
+manuscript above and link to the exact commit or release you used.
 
-1. **Read the detailed instructions.** Consult the [dataset README](Data_sets/README.md) to understand the supplied data and the [tool README](FocusDetection/README.md) to set up the required environment.
+## Repository contents
 
-2. **Copy the dataset into the tool directory.** Copy the data files and subdirectories inside `Data_sets/` directly into `FocusDetection/`. Preserve their relative paths and merge directories with matching names. Each item at `Data_sets/<relative-path>` should be available at `FocusDetection/<relative-path>` after copying.
+| Directory | Contents | Documentation |
+| --- | --- | --- |
+| [`Data_sets/`](Data_sets/) | Evaluation data and expert annotations | [Dataset guide](Data_sets/README.md) |
+| [`FocusDetection/`](FocusDetection/) | Detector, supporting scripts, and experiment workflows | [Tool guide](FocusDetection/README.md) |
 
-   Both directories contain a file named `README.md`. **Exclude the dataset's top-level `README.md` when copying**, so the tool's own README remains in place. Keep this overview README in `FocusDetection_Source/`.
+## Evaluation scope
 
-3. **Use the tool directory as the working directory.** Open a terminal in `FocusDetection_Source/FocusDetection/`. Run the commands shown in the tool README from this directory, using the relative paths documented there.
+The main evaluation covered 95 page states from 15 open-source HarmonyOS apps.
+Experts confirmed 193 focus issues across these page states. We used GLM-4.6V for
+multimodal review and ran the detector five times on the same inputs. The separate
+experiment with injected defects used a different set of test cases.
 
-4. **Run the relevant workflow.** Follow the commands in the [tool README](FocusDetection/README.md) for the detection or experiment workflow you wish to reproduce using the supplied data. Configure any required source-code paths, device connections, or model API credentials as described for that workflow. Refer to the same README for output locations and result interpretation.
+## Reproduce the evaluation
+
+Start in the directory containing this README and both directories listed above.
+Use a fresh working copy so that merging the data leaves your original files intact.
+
+1. **Set up the environment.** Follow the [tool guide](FocusDetection/README.md) to install the dependencies. Check the [dataset guide](Data_sets/README.md) for the inputs needed by your chosen workflow.
+2. **Copy the data.** Copy the contents of `Data_sets/` into `FocusDetection/`, preserving relative paths and merging directories with matching names. Skip only the top-level `Data_sets/README.md` so that `FocusDetection/README.md` stays intact. After copying, each input at `Data_sets/<relative-path>` should also be present at `FocusDetection/<relative-path>`.
+3. **Run the workflow.** From the repository root, run `cd FocusDetection`. Follow the detection or experiment commands in the [tool guide](FocusDetection/README.md). Depending on the workflow, you may need to configure source code paths, a device connection, or model API credentials. Keep credentials out of version control.
+4. **Check the outputs.** The [tool guide](FocusDetection/README.md) describes the output files and how to interpret them. When comparing results with the manuscript, include unresolved candidates in the main evaluation and keep the injected defects separate. The reported scores are averages across five runs, so a single run may differ.
